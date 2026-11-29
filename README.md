@@ -8,7 +8,11 @@ MDC-NGi（Next Generation innovation）是一款可自托管的影片刮削与�
 
 ## 近期更新
 
-[应用 OTA 26.11.27](https://github.com/li-peifeng/NGi/releases/tag/v26.11.27) 加入「立即更新演员映射表」，文件管理可显示完整路径并恢复上次浏览的目录，也修复了 Emby 洗版时网盘刷新引发的文件变化误报。Docker 部署安装本次 OTA 前，请先将低于 **26.11.26** 的基础镜像升级。[版本适用范围](https://github.com/li-peifeng/NGi/wiki/版本适用范围)
+- **26.11.29.2（发布中）** 自定义源支持[提供评分和评分人数](https://github.com/li-peifeng/NGi/wiki/源插件使用与规则#提供评分)。[许可证页](https://github.com/li-peifeng/NGi/wiki/许可证与PRO激活)的剩余换绑次数随心跳同步。
+- **26.11.29.1** 洗版可按类型选择[要替换的附属文件](https://github.com/li-peifeng/NGi/wiki/洗版旧资源管理#选择要替换的附属文件)。
+- **26.11.29** 支持刮削时保存演员头像，自动翻译可分别选择首选和备选引擎。
+
+Docker 用户请查看[当前基础镜像要求](https://github.com/li-peifeng/NGi/wiki/版本适用范围)，升级时保留原 `/data`。
 
 ## Features
 
@@ -39,7 +43,7 @@ MDC-NGi（Next Generation innovation）是一款可自托管的影片刮削与�
 | 功能 | 使用场景 |
 | --- | --- |
 | [多源刮削](https://github.com/li-peifeng/NGi/wiki/数据源与优先级) | 可给标题、演员、海报等字段分别设定来源优先级。自动识别的番号有误时，可在重试时指定番号或来源详情页。 |
-| [自定义源插件](https://github.com/li-peifeng/NGi/wiki/源插件使用与规则) | 可导入 JSON 或 JavaScript 规则扩展数据源，在管理页测试搜索和资料获取。 |
+| [自定义源插件](https://github.com/li-peifeng/NGi/wiki/源插件使用与规则) | 可导入 JSON 或 JavaScript 规则扩展数据源，在管理页测试搜索和资料获取。26.11.29.2 起可提供评分和评分人数，将原站评分换算为 5 分制后写入 NFO。 |
 | [命名与分类](https://github.com/li-peifeng/NGi/wiki/命名规则) | 用模板将番号、演员、分集和画质写入目录名或文件名。保存前可预览归档路径。 |
 | [六种整理模式](https://github.com/li-peifeng/NGi/wiki/整理模式与覆盖策略) | 支持硬链接、软链接、复制、移动、重新整理和原地整理。可手动批量提交，也可为不同监控目录分别配置处理规则。 |
 | [高清海报与预告片](https://github.com/li-peifeng/NGi/wiki/图片下载裁剪与水印) | 可用 Tenhow 与日亚查找高清海报，支持人脸定位裁剪、自定义水印及本地 NFO 输出。预告片下载使用对应来源的代理，符合条件的大文件可续传。 |
@@ -134,19 +138,11 @@ docker compose up -d
 
 如需以普通用户运行，可将 `user` 改为 `"10001:10001"`（镜像默认值）或 NAS 上有权限的 UID/GID，并为该用户配置数据目录、下载目录和整理目录的访问权限。已有实例切换运行用户前，请先核对现有数据和媒体文件的权限。
 
-### PRO 版设备标识
+### PRO 激活与许可证
 
-新激活 PRO 时，NGi 优先读取宿主机硬件 UUID。若「设置 → 许可证」提示无法读取 UUID，将 [compose.license-id.yaml](compose.license-id.yaml) 保存到原 Compose 文件旁，执行下列命令。
+Docker 新部署保留 `/data` 即可在「设置 → 系统 → 许可证」激活 PRO。NGi 优先使用硬件 UUID，缺少可用设备标识时会使用持久化安装身份。已有授权的实例继续保留当前绑定。
 
-```sh
-docker compose -f compose.yaml -f compose.license-id.yaml up -d ngi
-```
-
-初始化服务会把设备标识保存到 `ngi-license-id` 命名卷。许可证页显示「已检测到挂载的设备标识」后即可激活。重建时沿用同一个 Compose 项目名并保留该卷。后续维护也使用同样的两份 Compose 文件。
-
-首次激活也可手动准备标识。在 Compose 目录没有 `id` 文件时，运行 `openssl rand -hex 16 > ./id` 生成一次，在 `ngi` 的卷挂载中加入 `./id:/ngi-id:ro`，并确保容器用户可读取。已有标识时沿用原值。
-
-已有 PRO 授权的实例应保留原 `/data` 和已绑定的设备标识。若原实例使用 UUID，重建后应继续能读取同一个 UUID。已有 `/run/ngi-host-id` 或 `/ngi-id` 挂载的实例继续沿用原标识。手动挂载和换绑步骤见 [Docker 部署指南](https://github.com/li-peifeng/NGi/wiki/Docker部署#pro-版设备标识)。
+许可证页显示本机授权和心跳状态。从 26.11.29.2 起，换绑剩余次数随心跳同步，确认换绑时联网核对。完整操作见 [许可证与 PRO 激活](https://github.com/li-peifeng/NGi/wiki/许可证与PRO激活)。
 
 ## 更新与维护
 
