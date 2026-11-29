@@ -8,7 +8,7 @@ MDC-NGi（Next Generation innovation）是一款可自托管的影片刮削与�
 
 ## 近期更新
 
-- **26.11.29.3（已发布）** 自定义源支持[提供评分和评分人数](https://github.com/li-peifeng/NGi/wiki/源插件使用与规则#提供评分)。[许可证页](https://github.com/li-peifeng/NGi/wiki/许可证与PRO激活)的剩余换绑次数随心跳同步。
+- **[26.11.29.3（已发布）](https://github.com/li-peifeng/NGi/releases/tag/v26.11.29.3)** 自定义源支持[提供评分和评分人数](https://github.com/li-peifeng/NGi/wiki/源插件使用与规则#提供评分)。[许可证页](https://github.com/li-peifeng/NGi/wiki/许可证与PRO激活)的剩余换绑次数随心跳同步。
 - **26.11.29.1** 洗版可按类型选择[要替换的附属文件](https://github.com/li-peifeng/NGi/wiki/洗版旧资源管理#选择要替换的附属文件)。
 - **26.11.29** 支持刮削时保存演员头像，自动翻译可分别选择首选和备选引擎。
 
@@ -43,7 +43,7 @@ Docker 用户请查看[当前基础镜像要求](https://github.com/li-peifeng/N
 | 功能 | 使用场景 |
 | --- | --- |
 | [多源刮削](https://github.com/li-peifeng/NGi/wiki/数据源与优先级) | 可给标题、演员、海报等字段分别设定来源优先级。自动识别的番号有误时，可在重试时指定番号或来源详情页。 |
-| [自定义源插件](https://github.com/li-peifeng/NGi/wiki/源插件使用与规则) | 可导入 JSON 或 JavaScript 规则扩展数据源，在管理页测试搜索和资料获取。26.11.29.3 起可提供评分和评分人数，将原站评分换算为 5 分制后写入 NFO。 |
+| [自定义源插件](https://github.com/li-peifeng/NGi/wiki/源插件使用与规则) | 可导入 JSON 或 JavaScript 规则扩展数据源，在管理页测试搜索和资料获取。可[标记男演员和女演员](https://github.com/li-peifeng/NGi/wiki/源插件使用与规则#标记演员性别)。26.11.29.3 起可提供评分和评分人数，将原站评分换算为 5 分制后写入 NFO。 |
 | [命名与分类](https://github.com/li-peifeng/NGi/wiki/命名规则) | 用模板将番号、演员、分集和画质写入目录名或文件名。保存前可预览归档路径。 |
 | [六种整理模式](https://github.com/li-peifeng/NGi/wiki/整理模式与覆盖策略) | 支持硬链接、软链接、复制、移动、重新整理和原地整理。可手动批量提交，也可为不同监控目录分别配置处理规则。 |
 | [高清海报与预告片](https://github.com/li-peifeng/NGi/wiki/图片下载裁剪与水印) | 可用 Tenhow 与日亚查找高清海报，支持人脸定位裁剪、自定义水印及本地 NFO 输出。预告片下载使用对应来源的代理，符合条件的大文件可续传。 |
