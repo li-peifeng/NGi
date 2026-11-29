@@ -4,6 +4,18 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.11.29.3
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.29.3) · 2026-11-29
+
+### ✨ 新功能
+
+- 自定义源插件支持获取评分，可将网站的 10 分制、百分制等评分换算后写入 NFO。
+
+### 🐛 修复
+
+- 换绑剩余次数随许可证心跳同步，打开设置页时直接读取，提交换绑时再联网核对。
+
 ## 26.11.29.1
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.29.1) · 2026-11-29
