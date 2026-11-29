@@ -4,6 +4,22 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.11.29.1
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.29.1) · 2026-11-29
+
+### ✨ 新功能
+
+- 签发后台可批量重置换绑次数，每张选中的许可证恢复到 5 次。许可证查询移除了宿主指纹选项。
+- 洗版可勾选 Poster、Thumb、Fanart、剧照、预告片和字幕。未勾选的文件保留并跳过下载，需要打水印的图片会重新下载并覆盖，NFO 始终更新。
+
+### 🐛 修复
+
+- LitePan 挂载通过空目录删除检查后可自动清理。检查失败时保留目录并提示原因。
+- 补齐 DMM、7mmtv、Jav321、MissAV、AVMOO、JavDB 网页模式及 FALENO、DAHLIA 的演员头像下载。
+- 修复演员管理共用已确认的 PRO 授权。
+- 修复 AVbase 演员头像漏抓。作品资料缺少头像时会从对应演员详情补取。
+
 ## 26.11.29
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.29) · 2026-11-29 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.11.29) · 2026-11-29
