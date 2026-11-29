@@ -4,6 +4,19 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.11.30
+
+[Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.11.30) · 2026-11-30
+
+### 🐛 修复
+
+- 许可证页直接显示已缓存的换绑次数，心跳待确认时也能查看。打开换绑弹窗时会联网核对最新次数。
+
+### 👑 PRO 版本
+
+当前 HUB Docker 最新 Latest 版本 26.11.30
+Docker 镜像版本 26.11.30 以下需要更新镜像！
+
 ## 26.11.29.3
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.29.3) · 2026-11-29
@@ -22,6 +35,7 @@
 
 ### ✨ 新功能
 
+- 签发后台可批量重置换绑次数，每张选中的许可证恢复到 5 次。许可证查询移除了宿主指纹选项。
 - 洗版可勾选 Poster、Thumb、Fanart、剧照、预告片和字幕。未勾选的文件保留并跳过下载，需要打水印的图片会重新下载并覆盖，NFO 始终更新。
 
 ### 🐛 修复
