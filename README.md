@@ -8,11 +8,11 @@ MDC-NGi（Next Generation innovation）是一款可自托管的影片刮削与�
 
 ## 近期更新
 
-- **[26.11.29.3（已发布）](https://github.com/li-peifeng/NGi/releases/tag/v26.11.29.3)** 自定义源支持[提供评分和评分人数](https://github.com/li-peifeng/NGi/wiki/源插件使用与规则#提供评分)。[许可证页](https://github.com/li-peifeng/NGi/wiki/许可证与PRO激活)的剩余换绑次数随心跳同步。
-- **26.11.29.1** 洗版可按类型选择[要替换的附属文件](https://github.com/li-peifeng/NGi/wiki/洗版旧资源管理#选择要替换的附属文件)。
-- **26.11.29** 支持刮削时保存演员头像，自动翻译可分别选择首选和备选引擎。
+- **[26.12.01](https://github.com/li-peifeng/NGi/releases/tag/v26.12.01)** PRO 演员管理支持[检测并合并重名演员](https://github.com/li-peifeng/NGi/wiki/PRO演员管理与Emby自动补齐#重名演员管理)，可在[库内作品详情在线播放正片](https://github.com/li-peifeng/NGi/wiki/PRO演员管理与Emby自动补齐#查看库内作品并播放)。
+- **26.11.30.2** 手动任务的[高级设置](https://github.com/li-peifeng/NGi/wiki/手动任务与文件管理#任务独立配置)可关闭并放弃未保存的编辑。
+- **26.11.30.1** [设置](https://github.com/li-peifeng/NGi/wiki/首次配置与界面#设置标签)按整理、刮削、连接和系统分组；[洗版](https://github.com/li-peifeng/NGi/wiki/洗版旧资源管理#选择要替换的附属文件)可按类型替换附属文件，复用已有图片并补齐缺图。
 
-Docker 用户请查看[当前基础镜像要求](https://github.com/li-peifeng/NGi/wiki/版本适用范围)，升级时保留原 `/data`。
+当前 Docker `latest` 对应 **26.11.30**。低于该版本的基础镜像请先升级，重建容器时保留原 `/data`。[版本适用范围](https://github.com/li-peifeng/NGi/wiki/版本适用范围)
 
 ## Features
 
@@ -58,7 +58,7 @@ Docker 用户请查看[当前基础镜像要求](https://github.com/li-peifeng/N
 | 功能 | 使用场景 |
 | --- | --- |
 | [媒体管理](https://github.com/li-peifeng/NGi/wiki/PRO媒体管理) | 索引本地及已挂载的影片，按目录或名称筛选。可直接编辑 NFO、海报和字幕，在影片所在目录刮削，或下载缺少的剧照、字幕和预告片。 |
-| [Emby 演员管理](https://github.com/li-peifeng/NGi/wiki/PRO演员管理与Emby自动补齐) | 浏览选定 Emby 库的演员、作品和写真。可预览并补齐头像、简介等资料，也可按筛选结果一键补齐无头像演员。 |
+| [Emby 演员管理](https://github.com/li-peifeng/NGi/wiki/PRO演员管理与Emby自动补齐) | 浏览选定 Emby 库的演员、作品和写真。可预览并补齐头像或简介、按筛选结果一键补齐无头像演员、核对并合并重名演员，或打开库内作品详情在线播放。 |
 | [新入库自动补齐](https://github.com/li-peifeng/NGi/wiki/PRO演员管理与Emby自动补齐#配置-emby-webhook) | 配置 Emby 的「新增媒体」Webhook 后，NGi 会为新入库影片的演员补充缺失资料，可查看回调和队列进度。 |
 
 ## 功能介绍
