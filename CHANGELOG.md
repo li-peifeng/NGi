@@ -4,6 +4,18 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.11.30.2
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.30.2) · 2026-11-30
+
+### ✨ 新功能
+
+- 手动任务的高级设置新增「关闭」按钮，可放弃未保存的修改并返回创建任务。
+
+### 🐛 修复
+
+- 修复全局整理目录设为 `/` 时，使用独立整理设置的监控任务无法删除小文件和非白名单文件的问题。
+
 ## 26.11.30.1
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.30.1) · 2026-11-30
