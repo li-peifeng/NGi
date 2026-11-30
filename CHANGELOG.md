@@ -4,6 +4,22 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.12.01
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.01) · 2026-12-01
+
+### ✨ 新功能
+
+- 演员库内作品可打开独立的影片详情页，在线播放正片。显示简介、演员和播放。
+
+### ⚡ 性能
+
+- 并行读取演员列表和可见头像，头像加载完成后立即显示，减少逐行等待。
+
+### 👑 PRO 版本
+
+- PRO 演员管理新增「重名演员管理」，可检测同名和同一演员的不同艺名，核对后单组或批量合并。
+
 ## 26.11.30.2
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.30.2) · 2026-11-30
