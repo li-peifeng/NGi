@@ -8,6 +8,8 @@ MDC-NGi（Next Generation innovation）是一款可自托管的影片刮削与�
 
 ## 近期更新
 
+- **[26.12.01.2](https://github.com/li-peifeng/NGi/releases/tag/v26.12.01.2)** 正片、预告片直接播放失败时会[自动切换兼容模式](https://github.com/li-peifeng/NGi/wiki/PRO媒体管理#浏览与播放)。重名演员合并保留同片不同角色，并列出[需要复核的作品](https://github.com/li-peifeng/NGi/wiki/PRO演员管理与Emby自动补齐#tmdb-id-冲突与合并结果)。
+- **[26.12.01.1](https://github.com/li-peifeng/NGi/releases/tag/v26.12.01.1)** [自定义源可单独设置 API Key](https://github.com/li-peifeng/NGi/wiki/源插件使用与规则#配置插件-api-key)，重名合并会在线核对冲突的 TMDB ID，PRO 专属主题增至 10 种。
 - **[26.12.01](https://github.com/li-peifeng/NGi/releases/tag/v26.12.01)** PRO 演员管理支持[检测并合并重名演员](https://github.com/li-peifeng/NGi/wiki/PRO演员管理与Emby自动补齐#重名演员管理)，可在[库内作品详情在线播放正片](https://github.com/li-peifeng/NGi/wiki/PRO演员管理与Emby自动补齐#查看库内作品并播放)。
 - **26.11.30.2** 手动任务的[高级设置](https://github.com/li-peifeng/NGi/wiki/手动任务与文件管理#任务独立配置)可关闭并放弃未保存的编辑。
 - **26.11.30.1** [设置](https://github.com/li-peifeng/NGi/wiki/首次配置与界面#设置标签)按整理、刮削、连接和系统分组；[洗版](https://github.com/li-peifeng/NGi/wiki/洗版旧资源管理#选择要替换的附属文件)可按类型替换附属文件，复用已有图片并补齐缺图。
