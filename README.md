@@ -8,6 +8,7 @@ MDC-NGi（Next Generation innovation）是一款可自托管的影片刮削与�
 
 ## 近期更新
 
+- **[26.12.02](https://github.com/li-peifeng/NGi/releases/tag/v26.12.02)** 可在[演员详情编辑姓名、TMDB ID 和简介](https://github.com/li-peifeng/NGi/wiki/PRO演员管理与Emby自动补齐#编辑演员资料)，重名检测会使用已保存的[自定义演员映射](https://github.com/li-peifeng/NGi/wiki/自定义演员映射与AVDB#用于重名演员检测)。应用图标更新为橙白徽标，账号头像可上传至 5 MB。
 - **[26.12.01.2](https://github.com/li-peifeng/NGi/releases/tag/v26.12.01.2)** 正片、预告片直接播放失败时会[自动切换兼容模式](https://github.com/li-peifeng/NGi/wiki/PRO媒体管理#浏览与播放)。重名演员合并保留同片不同角色，并列出[需要复核的作品](https://github.com/li-peifeng/NGi/wiki/PRO演员管理与Emby自动补齐#tmdb-id-冲突与合并结果)。
 - **[26.12.01.1](https://github.com/li-peifeng/NGi/releases/tag/v26.12.01.1)** [自定义源可单独设置 API Key](https://github.com/li-peifeng/NGi/wiki/源插件使用与规则#配置插件-api-key)，重名合并会在线核对冲突的 TMDB ID，PRO 专属主题增至 10 种。
 - **[26.12.01](https://github.com/li-peifeng/NGi/releases/tag/v26.12.01)** PRO 演员管理支持[检测并合并重名演员](https://github.com/li-peifeng/NGi/wiki/PRO演员管理与Emby自动补齐#重名演员管理)，可在[库内作品详情在线播放正片](https://github.com/li-peifeng/NGi/wiki/PRO演员管理与Emby自动补齐#查看库内作品并播放)。
