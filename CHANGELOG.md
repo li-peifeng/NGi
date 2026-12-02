@@ -4,6 +4,21 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.12.02
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.02) · 2026-12-02
+
+### ✨ 新功能
+
+- 演员详情可直接修改姓名、TMDB ID 和简介。姓名与 TMDB ID 不匹配时会提示，清空 ID 后可保存自定姓名。
+- 应用 Logo、默认头像、浏览器标签页和主屏幕图标统一换成新版橙白徽标。
+- 用户头像上传上限从 1 MB 提高到 5 MB。
+
+### 🐛 修复
+
+- 重名演员检测会识别自定义映射里的原名、别名，优先推荐保存的自定义名称。
+- 修复部分 Emby 媒体库能检测、合并时却误报分页不完整的问题。
+
 ## 26.12.01.2
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.01.2) · 2026-12-01
