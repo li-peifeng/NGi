@@ -4,6 +4,15 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.12.02.4
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.02.4) · 2026-12-02
+
+### 🐛 修复
+
+- 修复 Madouqu 测试连接、刮削影片资料和下载封面时出现 HTTP 520 的问题。
+- 修复 OTA 发布后因 GitHub 列表更新延迟而漏记公开更新日志的问题。
+
 ## 26.12.02.3
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.02.3) · 2026-12-02
