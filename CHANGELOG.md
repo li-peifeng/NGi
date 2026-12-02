@@ -4,6 +4,26 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.12.02.3
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.02.3) · 2026-12-02
+
+### 🐛 修复
+
+- 修复 Emby 合并别名时旧演员署名残留的问题。普通保存未生效时，可通过新版 Magic Tools 按人物 ID 转移。
+
+## 26.12.02.2
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.02.2) · 2026-12-02
+
+### ✨ 新功能
+
+- 账号设置新增明亮和暗黑两张头像卡片，可分别上传，切换主题时自动换图。
+
+### 🐛 修复
+
+- 修复 CloudDrive2 挂载拒绝重命名时，刮削失败的影片无法移入失败目录的问题。
+
 ## 26.12.02.1
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.02.1) · 2026-12-02
