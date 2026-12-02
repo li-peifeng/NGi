@@ -4,6 +4,20 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.12.02.1
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.02.1) · 2026-12-02
+
+### 🐛 修复
+
+- 修复刮削失败后，影片无法移动到同一网盘挂载内的失败目录的问题。
+- 修复 STRM 洗版时，新旧视频同目录且元数据另存时漏清理旧海报、缩略图和背景图的问题。
+- 修复 Madouqu 测试连接和刮削影片资料时因缺少语言请求头而返回 HTTP 520 的问题。
+
+### ⚡ 性能
+
+- 加快 Emby 重名演员检测和合并，减少重复读取演员和逐部查询影片。
+
 ## 26.12.02
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.02) · 2026-12-02
