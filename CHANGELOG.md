@@ -4,6 +4,15 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.12.03.2
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.03.2) · 2026-12-03
+
+### 🐛 修复
+
+- 修复 Emby 演员合并时部分关联影片漏处理的问题，遇到临时保存失败会核对后自动重试。
+- 修复同一源目录内的不同影片因清理设置排队等待的问题，正在使用的视频和字幕仍受保护。
+
 ## 26.12.03.1
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.03.1) · 2026-12-03
