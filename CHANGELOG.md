@@ -4,6 +4,21 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.12.03
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.03) · 2026-12-03
+
+### 🐛 修复
+
+- 修复命名设置的「字段 - 分类」缺少「里番」选项的问题。
+- 修复 STRM 洗版时，云盘目录漏列图片或旧原片仍有历史记录，导致旧海报、缩略图和背景图残留的问题。
+- 修复 CloudDrive2 刷新挂载后，洗版或重试清理误报视频已变化的问题。
+- 修复已刮削影片重新刮削时误触发洗版，导致原视频被当成低优先级新版删除的问题。
+
+### ⚡ 性能
+
+- 重名演员合并按来源演员的关联作品更新，合并别名时按标签和类型查询相关影片，减少整库扫描。
+
 ## 26.12.02.4
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.02.4) · 2026-12-02
