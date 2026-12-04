@@ -4,6 +4,14 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.12.04.2
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.04.2) · 2026-12-04
+
+### 🐛 修复
+
+- 修复刮削记录全选后，因选中记录太多而无法删除的问题。
+
 ## 26.12.04.1
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.04.1) · 2026-12-04
