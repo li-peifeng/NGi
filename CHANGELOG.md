@@ -4,6 +4,15 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.12.04
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.04) · 2026-12-04
+
+### 🐛 修复
+
+- 修复 STRM 洗版漏掉旧目录中同名、不同后缀的原视频，例如 MP4 和 MKV。符合洗版规则的旧片会一起处理。
+- 修复大型 Emby 库无法删除演员关联的问题，删除前按页核对，取消固定条数上限。
+
 ## 26.12.03.3
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.03.3) · 2026-12-03
