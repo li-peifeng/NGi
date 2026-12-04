@@ -8,6 +8,9 @@ MDC-NGi（Next Generation innovation）是一款可自托管的影片刮削与�
 
 ## 近期更新
 
+- **[26.12.04.1](https://github.com/li-peifeng/NGi/releases/tag/v26.12.04.1)** 厂商前缀番号统一按[短番号整理目录](https://github.com/li-peifeng/NGi/wiki/命名规则#番号与输出身份)。修复视频覆盖，[洗版](https://github.com/li-peifeng/NGi/wiki/洗版旧资源管理#选择要替换的附属文件)可把未勾选的图片、剧照、预告片和字幕随新版复用。
+- **[26.12.04](https://github.com/li-peifeng/NGi/releases/tag/v26.12.04)** [STRM 洗版](https://github.com/li-peifeng/NGi/wiki/洗版旧资源管理#同名不同后缀的原视频)核对同名不同后缀的原片，大型 Emby 库[删除演员关联](https://github.com/li-peifeng/NGi/wiki/PRO演员管理与Emby自动补齐#删除演员与关联)时按页核对。
+- **[26.12.03.3](https://github.com/li-peifeng/NGi/releases/tag/v26.12.03.3)** 新增[自动补齐历史字幕](https://github.com/li-peifeng/NGi/wiki/字幕匹配与命名#ngi-字幕仓库自动补齐)开关和[日志分析导出](https://github.com/li-peifeng/NGi/wiki/日志与故障排查#分析导出)，改进 NFO 写入和小体积封面兜底。
 - **[26.12.03.1](https://github.com/li-peifeng/NGi/releases/tag/v26.12.03.1)** 自定义源支持[兜底整理分类](https://github.com/li-peifeng/NGi/wiki/源插件使用与规则#配置兜底整理分类)，普通番号序号不足三位会[补零](https://github.com/li-peifeng/NGi/wiki/命名规则#番号与输出身份)，原地重刮用新资料更新 NFO。
 - **[26.12.03](https://github.com/li-peifeng/NGi/releases/tag/v26.12.03)** 重刮已有结果会[跳过洗版](https://github.com/li-peifeng/NGi/wiki/洗版旧资源管理#触发和保留范围)，改进 STRM 旧附属文件清理和 Emby 别名合并。
 - **[26.12.02.2](https://github.com/li-peifeng/NGi/releases/tag/v26.12.02.2)** [账号头像](https://github.com/li-peifeng/NGi/wiki/首次配置与界面#创建账号和登录)可为明亮和暗黑主题分别上传。
