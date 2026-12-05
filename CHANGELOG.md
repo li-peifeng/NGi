@@ -4,6 +4,14 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.12.05.3
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.05.3) · 2026-12-05
+
+### ✨ 新功能
+
+- 刮削日志显示 ThePornDB 和 StashDB 的 pHash 抽帧进度、匹配结果，以及何时改用片名搜索。
+
 ## 26.12.05.2
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.05.2) · 2026-12-05
