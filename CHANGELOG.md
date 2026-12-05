@@ -6,7 +6,7 @@
 
 ## 26.12.06.1
 
-[Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.12.06.1) · 2026-12-06
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.06.1) · 2026-12-06 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.12.06.1) · 2026-12-06
 
 ### 👑 PRO 版本
 
