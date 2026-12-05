@@ -4,6 +4,20 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.12.05.2
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.05.2) · 2026-12-05
+
+### ✨ 新功能
+
+- 欧美刮削新增 pHash 画面识别，文件名缺失时也可用视频指纹查找影片。
+
+### 🐛 修复
+
+- ThePornDB 和 StashDB 只在 pHash 完全一致时采用指纹结果。指纹不同就继续按片名搜索。
+- StashDB 支持用片商缩小片名搜索范围，也会核对演员别名。没有找到匹配时会显示未找到，不再把无关影片报成片名冲突。
+- 修复 WowGirls 等欧美影片按「片商 - 片名 - 演员」命名时被当作无效番号的问题。这类文件会自动使用欧美数据源匹配。
+
 ## 26.12.05.1
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.05.1) · 2026-12-05
