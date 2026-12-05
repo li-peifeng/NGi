@@ -4,6 +4,15 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.12.05
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.05) · 2026-12-05
+
+### 🐛 修复
+
+- 从来源下载的剧照只保存至少 30 KB 的可用图片。所有候选海报都不可用时跳过海报，开启图片严格模式也能继续整理。
+- 带厂商数字前缀的番号，目录和文件名统一用短番号，例如 `GANA-2348/GANA-2348.mp4`。已有文件可通过「重新整理」改名。
+
 ## 26.12.04.2
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.04.2) · 2026-12-04
