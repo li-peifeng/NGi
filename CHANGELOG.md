@@ -4,6 +4,21 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.12.05.1
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.05.1) · 2026-12-05
+
+### ✨ 新功能
+
+- StashDB 可作为独立的欧美数据源。可单独设置 API Key、选择刮削顺序，并用视频画面或详情链接获取影片资料。
+- 欧美刮削新增 pHash 画面识别，文件名缺失或视频换过压制版本时也可尝试匹配，相近结果可手动核对。
+
+### 🐛 修复
+
+- 修复 StashDB 按片名刮削时，正确影片被大量相近结果挡住的问题。影片无法确认时自动跳过该来源，候选链接记入日志。
+- 刮削时源视频短暂不可见会自动复查。文件仍找不到时，任务会显示缺失的源路径。
+- 修复不同 LTX 版本整理成同一个文件名时，Emby 已找到旧版却无法洗版的问题。
+
 ## 26.12.05
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.05) · 2026-12-05
