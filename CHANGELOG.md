@@ -4,9 +4,27 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.12.06.2
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.06.2) · 2026-12-06
+
+### 🐛 修复
+
+- 修复关闭跨库清理时，Emby 其他媒体库的同番号旧版仍会影响新版洗版的问题。
+- 修复 JavDB 新图片地址导致封面和剧照无法下载的问题。剧照下载日志会显示每个来源的成功张数，以及是否还有来源可尝试。
+
 ## 26.12.06.1
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.06.1) · 2026-12-06 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.12.06.1) · 2026-12-06
+
+### 👑 PRO 版本
+
+当前 HUB Docker 最新 Latest 版本 26.12.06.1
+Docker 镜像版本 26.12.06.1 以下需要更新镜像！
+
+## 26.12.06
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.06) · 2026-12-06
 
 ### ✨ 新功能
 
