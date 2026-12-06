@@ -8,15 +8,6 @@
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.06.1) · 2026-12-06 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.12.06.1) · 2026-12-06
 
-### 👑 PRO 版本
-
-当前 HUB Docker 最新 Latest 版本 26.12.06.1
-Docker 镜像版本 26.12.06.1 以下需要更新镜像！
-
-## 26.12.06
-
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.06) · 2026-12-06
-
 ### ✨ 新功能
 
 - 元数据设置新增「按需刮削」。关键资料齐全时可跳过低优先级站点，默认关闭。
