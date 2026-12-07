@@ -4,6 +4,32 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.12.08
+
+[Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.12.08) · 2026-12-08
+
+### ✨ 新功能
+
+- 新增独立部署的 NGi AI Support，可在 Telegram 群按 NGi 版本答疑，并通过后台管理对话和知识库。
+
+### 🐛 修复
+
+- 修复演员补齐队列显示头像齐全却看不到头像的问题。
+
+### ⚡ 性能
+
+- 刮削详情优先刷新进度和新增日志，加快有大量历史记录时的详情和洗版查询。
+- Emby 演员作品分页读取，翻页和重启后可复用本地作品索引。
+- 欧美刮削可在重启后复用已算好的视频指纹，减少重复抽帧。
+- ARM64 Docker 镜像减少批量刮削图片时的内存占用。
+- 刮削详情按需加载剧照，任务刷新时复用未变更的图片，降低大图浏览的内存占用。
+- 演员列表和首页最新演员从本地索引分页读取，索引在后台更新，减少打开页面时的等待。
+
+### 👑 PRO 版本
+
+当前 HUB Docker 最新 Latest 版本 26.12.08
+Docker 镜像版本 26.12.08 以下需要更新镜像！
+
 ## 26.12.07
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.07) · 2026-12-07
