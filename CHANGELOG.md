@@ -4,6 +4,25 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.12.07
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.07) · 2026-12-07
+
+### ✨ 新功能
+
+- 演员管理现全部用户可用，可浏览 Emby 演员和作品、合并重名演员，并使用数据源和自动补齐。
+- 「数据源」新增演员来源设置。可测试和配置 Gfriends、TMDB、Graphis、Wikidata、ThePornDB，分别设置头像和简介的查找顺序。
+
+### 🐛 修复
+
+- 刮削只使用已开启且在当前影片分类优先级中选中的数据源，指定详情链接也适用。
+- 修复手动任务的数据源优先级列表误关闭。
+- 移除整理和洗版的目录锁，同一目录里的不同影片可以继续各自的任务。
+
+### ⚡ 性能
+
+- 加快刮削记录中「翻译失败」的筛选，系统会自动为已有记录建立翻译状态。
+
 ## 26.12.06.2
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.06.2) · 2026-12-06
