@@ -4,6 +4,14 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.12.09.1
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.09.1) · 2026-12-09
+
+### 🐛 修复
+
+- 演员库内影片详情的剧照改用画廊，缩略图按原比例排列，点开可全屏查看并左右切换。
+
 ## 26.12.09
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.09) · 2026-12-09 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.12.09) · 2026-12-09
