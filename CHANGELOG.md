@@ -4,6 +4,21 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.12.08.1
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.08.1) · 2026-12-08
+
+### ✨ 新功能
+
+- 自动补齐演员头像时，其他来源都没有可用头像，就使用刮削保存的本地头像。
+
+### 🐛 修复
+
+- 修复同一 Emby 媒体库分在多个目录时漏查旧版的问题。任务日志会说明命中的路径为什么被跳过。
+- 修复安卓 PWA 顶部状态栏固定为黑色的问题，状态栏随界面主题配色。
+- 修复 CD2 挂载目录刷新后反复无法重试洗版的问题。确认还是同一挂载和原来的文件后，可继续清理旧版和附件。
+- 自定义演员映射只匹配完整的演员原名、别名或自定义名。
+
 ## 26.12.08
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.08) · 2026-12-08 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.12.08) · 2026-12-08
