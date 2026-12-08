@@ -4,6 +4,19 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.12.09
+
+[Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.12.09) · 2026-12-09
+
+### 🐛 修复
+
+- 媒体详情的剧照改成单行横滑，新增胶片边框，横图和竖图按原比例完整显示。
+
+### 👑 PRO 版本
+
+当前 HUB Docker 最新 Latest 版本 26.12.09
+Docker 镜像版本 26.12.09 以下需要更新镜像！
+
 ## 26.12.08.5
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.08.5) · 2026-12-08 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.12.08.5) · 2026-12-08
