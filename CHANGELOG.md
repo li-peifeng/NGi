@@ -4,6 +4,15 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.12.08.3
+
+[Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.12.08.3) · 2026-12-08
+
+### 👑 PRO 版本
+
+当前 HUB Docker 最新 Latest 版本 26.12.08.2
+Docker 镜像版本 26.12.08.2 以下需要更新镜像！
+
 ## 26.12.08.2
 
 [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.12.08.2) · 2026-12-08
