@@ -4,6 +4,14 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.12.09.2
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.09.2) · 2026-12-09
+
+### 🐛 修复
+
+- 修复 Emby 中同一影片有多个版本时，演员需要重复合并的问题。确认一次即可更新各版本。
+
 ## 26.12.09.1
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.09.1) · 2026-12-09
