@@ -4,6 +4,14 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.12.09.3
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.09.3) · 2026-12-09
+
+### 🐛 修复
+
+- 修复已保存全局 ThePornDB API Key，监控目录或手动任务仍报未配置的问题。独立 Key 留空且 API 地址相同时，自动使用全局 Key。
+
 ## 26.12.09.2
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.09.2) · 2026-12-09
