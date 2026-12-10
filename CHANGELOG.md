@@ -4,6 +4,20 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.12.10.1
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.10.1) · 2026-12-10
+
+### 🐛 修复
+
+- 修复 `t2800586` 这类文件名被识别成错误番号、导致海报生成失败的问题。现在能正确识别为 `T28-586` 并按日系有码影片整理。
+
+### ⚡ 性能
+
+- 批量整理后，Emby 可同时查找多个影片路径，更快刷新媒体库。
+- 刮削和高清海报搜索共用已解析的演员表，连续查找不同影片的演员别名更快，校验大表时也更省内存。
+- 恢复手动批次时，核对大量历史任务和统计完成进度更快。
+
 ## 26.12.10
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.10) · 2026-12-10
