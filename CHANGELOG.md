@@ -4,6 +4,14 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.12.11.2
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.11.2) · 2026-12-11
+
+### 🐛 修复
+
+- 修复部分欧美影片匹配到资料后，生成海报时仍提示确认分类的问题。
+
 ## 26.12.11.1
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.11.1) · 2026-12-11
