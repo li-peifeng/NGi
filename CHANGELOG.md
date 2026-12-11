@@ -4,6 +4,20 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.12.11.1
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.11.1) · 2026-12-11
+
+### ✨ 新功能
+
+- 下载设置可填写海报最低宽度和高度，原图分辨率不足时自动尝试下一来源。
+
+### 🐛 修复
+
+- 保留不足 30 KB 但原图长边超过 640、短边超过 480 像素的图片，横图和竖图均适用。
+- Tenhow 和日亚都有竖版海报时，优先使用原图分辨率较高的一张，避免低清日亚图覆盖高清海报。
+- 修复部分 LTX 影片重新整理并补字幕时被移到有码目录的问题。
+
 ## 26.12.11
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.11) · 2026-12-11
