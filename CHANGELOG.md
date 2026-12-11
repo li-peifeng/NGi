@@ -4,6 +4,14 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.12.11
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.11) · 2026-12-11
+
+### 🐛 修复
+
+- 迅雷字幕先按文件名识别语言，没标明时再检查对白，跳过识别出的外语字幕。
+
 ## 26.12.10.3
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.10.3) · 2026-12-10
