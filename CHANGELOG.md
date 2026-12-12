@@ -4,6 +4,15 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.12.12
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.12) · 2026-12-12
+
+### ✨ 新功能
+
+- 手动和监控任务支持批量「自定义刮削」，可多选海报、封面、剧照、预告片和字幕，指定来源并同步更新 NFO。重新匹配字幕已合并到这里。
+- 本地字幕库有更新时，也能自动为已刮削的影片补齐缺少的字幕。
+
 ## 26.12.11.2
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.11.2) · 2026-12-11
