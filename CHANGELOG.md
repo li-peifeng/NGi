@@ -4,6 +4,19 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.12.13
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.13) · 2026-12-13
+
+### ✨ 新功能
+
+- 关闭目录监控时，可查看等待中和处理中的任务，选择是否一起停止。
+
+### 🐛 修复
+
+- 整理目录和元数据目录不能设在监控目录内，发现冲突时会提示具体路径。
+- 修复云盘短暂断开后旧文件被批量刮削、整理后的视频被重复刮削的问题。挂载异常时也能关闭监控。
+
 ## 26.12.12.1
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.12.1) · 2026-12-12
