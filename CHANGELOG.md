@@ -4,6 +4,19 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.12.12.1
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.12.1) · 2026-12-12
+
+### ✨ 新功能
+
+- 刮削记录可按「无字幕失败」筛选，快速找出因未匹配到字幕而失败的影片。
+- AI 翻译可分别设置系统、标题和简介提示词，原有提示词保留为系统提示词。
+
+### 🐛 修复
+
+- 选择「重新翻译」时，每次都用原文重译。普通刮削、重试和整理仍可复用最新译文。
+
 ## 26.12.12
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.12) · 2026-12-12
