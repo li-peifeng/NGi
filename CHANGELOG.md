@@ -4,6 +4,15 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.12.14
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.14) · 2026-12-14
+
+### 🐛 修复
+
+- 调整明暗主题配色，统一图标和状态标签，修复部分文字、输入框和 Webhook 编辑光标错位的问题。
+- 优化自定义分类规则的排版，减少空白，解决正则表达式被 AI 按钮遮挡的问题。
+
 ## 26.12.13.2
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.13.2) · 2026-12-13
@@ -15,6 +24,7 @@
 
 ### 🐛 修复
 
+- 修复调试版在并行抓取影片资料时可能意外退出的问题。
 - 修复开启「重新翻译」后，Emby 联动刮削报错或只更新译文的问题。
 - 修复 Tenhow 部分高清海报无法下载或串片的问题，支持带厂商前缀的商品编号，补充 62 个演员页面。
 
