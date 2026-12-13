@@ -4,6 +4,18 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.12.13.1
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.13.1) · 2026-12-13
+
+### ✨ 新功能
+
+- 媒体管理可按片名、文件名、添加日期、修改日期或文件大小排序，支持升降序并记住上次选择。
+
+### ⚡ 性能
+
+- 媒体管理从数据库直接加载已扫描的影片，打开和翻页更快，未变化的列表和图片无需重复下载。
+
 ## 26.12.13
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.13) · 2026-12-13
