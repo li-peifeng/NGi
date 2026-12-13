@@ -4,6 +4,21 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.12.13.2
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.13.2) · 2026-12-13
+
+### ✨ 新功能
+
+- 可识别 Jasna LTX 画质，用于命名、NFO 标签和洗版比较。媒体管理工具栏新增「LTX 画质」，可批量探测和筛选视频。
+- Tenhow 演员目录每周自动更新。搜索高清海报时优先查本地，遇到未收录的演员会在线查找并记住地址。
+
+### 🐛 修复
+
+- 修复调试版在并行抓取影片资料时可能意外退出的问题。
+- 修复开启「重新翻译」后，Emby 联动刮削报错或只更新译文的问题。
+- 修复 Tenhow 部分高清海报无法下载或串片的问题，支持带厂商前缀的商品编号，补充 62 个演员页面。
+
 ## 26.12.13.1
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.13.1) · 2026-12-13
