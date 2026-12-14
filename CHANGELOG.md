@@ -4,9 +4,18 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 2026.172
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.172) · 2026-12-14
+
+### ✨ 新功能
+
+- PRO 版新增番号刮削 API，其他应用可直接获取影片资料和图片，支持翻译和高清海报。可单独设置并发数、每个数据源和字段优先级，不生成刮削记录。
+- 可识别 Jasna LTX 画质，用于命名、NFO 标签和洗版比较。媒体管理支持批量探测和筛选，卡片右下角的画质标签改为小圆角。
+
 ## 2026.171
 
-[Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=2026.171) · 2026-12-14
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.171) · 2026-12-14 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=2026.171) · 2026-12-14
 
 ### ✨ 新功能
 
