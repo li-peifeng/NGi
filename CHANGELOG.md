@@ -4,6 +4,14 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 2026.173
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.173) · 2026-12-14
+
+### ✨ 新功能
+
+- 可识别 Jasna LTX 画质，用于命名、NFO 标签和洗版比较。
+
 ## 2026.172
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.172) · 2026-12-14
