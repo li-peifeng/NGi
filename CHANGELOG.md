@@ -4,6 +4,21 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 26.12.14.1
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.14.1) · 2026-12-14
+
+### ✨ 新功能
+
+- PRO 版新增番号刮削 API，其他应用可直接获取影片资料和图片，支持自动翻译和高清海报，不生成刮削记录。标题旁显示小号 PRO 标识，问号悬停时仅变色，点击可查看用法。
+- 可识别 Jasna LTX 画质，用于命名、NFO 标签和洗版比较。媒体管理可批量探测和筛选视频，画质小标志显示在卡片底部的年份右侧。
+
+### 🐛 修复
+
+- 从演员详情用浏览器返回时，保留原来的搜索结果、筛选条件和页码。
+- 修复 Emby 联动原地整理的字幕命名。开启外挂字幕命名后，视频、字幕、NFO 和带前缀的图片会在原目录一起加上「-C」等后缀。
+- 修复从 Emby 插件刮削时只处理 CD1、漏掉同目录其他分集的问题。
+
 ## 26.12.14
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.14) · 2026-12-14
