@@ -4,14 +4,33 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 2026.171
+
+[Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=2026.171) · 2026-12-14
+
+### ✨ 新功能
+
+- 版本号改为「年份.序号」统一标识。
+- 可识别 Jasna LTX 画质，用于命名、NFO 标签和洗版比较。媒体管理支持批量探测和筛选。
+- PRO 版新增番号刮削 API，其他应用可直接获取影片资料和图片，支持自动翻译和高清海报，不生成刮削记录。
+
+### 🐛 修复
+
+- 修复更新成功后因清理旧版本失败或容器重启而误回退的问题。需更新 Docker 镜像。
+
+### 👑 PRO 版本
+
+当前 HUB Docker 最新 Latest 版本 2026.171
+Docker 镜像版本 2026.171 以下需要更新镜像！
+
 ## 26.12.14.1
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.14.1) · 2026-12-14
 
 ### ✨ 新功能
 
-- PRO 版新增番号刮削 API，其他应用可直接获取影片资料和图片，支持自动翻译和高清海报，不生成刮削记录。
-- 可识别 Jasna LTX 画质，用于命名、NFO 标签和洗版比较。媒体管理可批量探测和筛选视频。
+- PRO 版新增番号刮削 API，其他应用可直接获取影片资料和图片，支持自动翻译和高清海报，不生成刮削记录。标题旁显示小号 PRO 标识，问号悬停时仅变色，点击可查看用法。
+- 可识别 Jasna LTX 画质，用于命名、NFO 标签和洗版比较。媒体管理可批量探测和筛选视频，画质小标志显示在卡片底部的年份右侧。
 
 ### 🐛 修复
 
