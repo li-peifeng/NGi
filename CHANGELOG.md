@@ -4,6 +4,17 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 2026.175
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.175) · 2026-12-15
+
+### 🐛 修复
+
+- 修复洗版回滚后重试时，可能显示成功却仍留下旧视频的问题。
+- 修复分集洗版时，已入库分集的 STRM 被误当成旧版，导致后续分集无法入库的问题。
+- 修复原地整理误报监控目录冲突的问题。其他模式的整理目录和单独设置的元数据目录仍需放在监控范围外。
+- 修复 JavDB App 无法登录和刮削的问题，保留网页 Cookie 模式。
+
 ## 2026.173
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.173) · 2026-12-14
