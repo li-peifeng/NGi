@@ -4,6 +4,20 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 2026.179
+
+[Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=2026.179) · 2026-12-15
+
+### 🐛 修复
+
+- 修复旧镜像可能直接安装新版 OTA 的问题。发布新镜像后，旧镜像会提示先更新镜像。
+- 修复更新日志可能写错更新方式的问题，发布时自动核对 Docker Hub 最新镜像版本和最低镜像要求。
+
+### 👑 PRO 版本
+
+当前 HUB Docker 最新 Latest 版本 2026.179
+Docker 镜像版本 2026.179 以下需要更新镜像！
+
 ## 2026.178
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.178) · 2026-12-15
