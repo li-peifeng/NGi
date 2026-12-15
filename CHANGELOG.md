@@ -4,6 +4,28 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 2026.177
+
+[Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=2026.177) · 2026-12-15
+
+### ✨ 新功能
+
+- 洗版支持多个媒体库共用回收目录。可添加网盘上的额外回收目录，跨盘时自动选用同盘位置，并按保留天数清理其中的历史文件。
+
+### 🐛 修复
+
+- 洗版按优先级保留旧版时，任务显示「已跳过」并说明原因，不再计入失败。
+- 修复网盘重挂后回收文件一直无法清理的问题。连续三次未能清理会告警，目录设置有误时会提示具体行号。
+
+### ⚠️ 破坏性变更
+
+- 旧版无法识别洗版新增的「已跳过」状态。产生这类记录后，回退旧版可能无法打开包含它们的记录页。
+
+### 👑 PRO 版本
+
+当前 HUB Docker 最新 Latest 版本 2026.177
+Docker 镜像版本 2026.177 以下需要更新镜像！
+
 ## 2026.176
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.176) · 2026-12-15 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=2026.176) · 2026-12-15
