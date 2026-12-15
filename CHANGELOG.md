@@ -4,6 +4,14 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 2026.178
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.178) · 2026-12-15
+
+### ✨ 新功能
+
+- 优化通知，图文，纯文字，单条和批次都有独立的成功、失败模板，可分别编辑和预览。
+
 ## 2026.177
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.177) · 2026-12-15 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=2026.177) · 2026-12-15
