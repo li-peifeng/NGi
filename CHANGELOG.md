@@ -4,6 +4,15 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 2026.180
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.180) · 2026-12-16
+
+### 🐛 修复
+
+- 修复多线程刮削时同一数据源冷却失效的问题。搜索、详情和重试共用冷却时间，等待冷却不计入任务超时。
+- 修复部分短番号补零后，DMM 搜得到却匹配不到的问题。
+
 ## 2026.179
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.179) · 2026-12-15 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=2026.179) · 2026-12-15
