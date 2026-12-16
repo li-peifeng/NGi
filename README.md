@@ -166,15 +166,6 @@ Docker 新部署保留 `/data` 即可在「设置 → 系统 → 许可证」激
 
 先查看 [常见问题](https://github.com/li-peifeng/NGi/wiki/常见问题)和[日志与故障排查](https://github.com/li-peifeng/NGi/wiki/日志与故障排查)。提交 [GitHub Issue](https://github.com/li-peifeng/NGi/issues) 时，请附上应用版本、镜像标签、出错步骤及对应日志，并遮盖账号、密钥和私人路径。
 
-## 致谢与支持
-
-感谢原版 MDC-NG 作者。MDC-NGi 基于原版工具的使用流程重构，后端使用 Rust，Web 界面使用 Next.js，支持 SQLite 和 PostgreSQL。
-
-<details>
-<summary>支持原作者</summary>
-
-<img src="https://user-images.githubusercontent.com/124132602/222636597-f8d48940-a528-41e8-9362-8d15f7517bf6.png" width="200" alt="原作者赞助二维码" />
-
-</details>
+## 支持作者
 
 [支持 MDC-NGi 维护者](https://ifdian.net/a/leoavdb)
