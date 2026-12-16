@@ -4,6 +4,14 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 2026.181
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.181) · 2026-12-16
+
+### 🐛 修复
+
+- 修复带数字前缀的番号在整理时缩短后，洗版误报番号不一致的问题。
+
 ## 2026.180
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.180) · 2026-12-16
