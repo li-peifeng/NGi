@@ -4,6 +4,21 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 2026.182
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.182) · 2026-12-16
+
+### ✨ 新功能
+
+- 媒体管理和刮削记录可识别 Jasna 的 Lada 模型。混合影片同时显示 Lada 和 LTX 画质，支持按「含 Lada」筛选。
+
+### 🐛 修复
+
+- 修复 StashDB 找不到 BangBus.19.08.28 这类片商名连写的欧美影片的问题。
+- 修复网站验证超时后反复调用 FlareSolverr 导致 CPU 占用过高的问题。
+- 修复洗版回滚后重试刮削成功却仍留下旧版的问题。洗版记录会提示回滚或分集不全的原因，并提供「重试刮削」入口。
+- 修复手动更换缩略图（thumb）后，背景图（fanart）仍显示旧图的问题。
+
 ## 2026.181
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.181) · 2026-12-16
