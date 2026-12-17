@@ -4,6 +4,14 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 2026.189
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.189) · 2026-12-17
+
+### 🐛 修复
+
+- 修复网盘洗版时首页和任务列表可能超时的问题。没有待清理文件时，跳过不必要的路径检查。
+
 ## 2026.188
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.188) · 2026-12-17 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=2026.188) · 2026-12-17
