@@ -4,6 +4,14 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 2026.185
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.185) · 2026-12-17
+
+### 🐛 修复
+
+- 修复通过同一域名访问 NGi 时，已识别到内网 IP 却仍打开 Emby 外网地址的问题。Emby 设置页可查看本次访问的判断结果。
+
 ## 2026.184
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.184) · 2026-12-17
