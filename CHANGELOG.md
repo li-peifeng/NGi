@@ -4,6 +4,18 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 2026.187
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.187) · 2026-12-17
+
+### ✨ 新功能
+
+- 命名设置可分别控制番号补零和去掉数字前缀，文件名、目录和 NFO 同步生效。搜索仍兼容不同写法。
+
+### 🐛 修复
+
+- 修复洗版遇到非 UTF-8 的 NFO 时任务失败的问题。无法解析时会忽略其内容，并在日志中标明文件路径。
+
 ## 2026.186
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.186) · 2026-12-17
