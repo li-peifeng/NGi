@@ -4,6 +4,22 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 2026.186
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.186) · 2026-12-17
+
+### ✨ 新功能
+
+- 设置新增「API」标签页，可集中管理密钥和联动，在页面底部搜索接口并复制地址。
+
+### ⚠️ 破坏性变更
+
+- 手动任务专用接口已移除。已有调用请在「API」页创建密钥，改用网页原有的手动任务接口。
+
+### 👑 PRO 版本
+
+- PRO 版可为不同应用创建多把 API Key，分别选择可用接口。番号刮削和 Emby 联动可共用同一把密钥。
+
 ## 2026.185
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.185) · 2026-12-17
