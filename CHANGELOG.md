@@ -4,6 +4,14 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 2026.184
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.184) · 2026-12-17
+
+### 🐛 修复
+
+- 修复通过反向代理打开 Emby 时内外网地址选错的问题，优先按访问者 IP 选择。
+
 ## 2026.183
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.183) · 2026-12-17
