@@ -6,7 +6,7 @@
 
 ## 2026.188
 
-[Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=2026.188) · 2026-12-17
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.188) · 2026-12-17 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=2026.188) · 2026-12-17
 
 ### 🐛 修复
 
