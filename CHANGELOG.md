@@ -4,6 +4,20 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 2026.188
+
+[Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=2026.188) · 2026-12-17
+
+### 🐛 修复
+
+- 修复 OTA 更新时因一次短暂超时就回退到旧版的问题。需更新 Docker 镜像后生效。
+- 修复刮削记录显示的番号与整理结果不一致的问题。补零前后的番号都能搜到同一条记录。
+
+### 👑 PRO 版本
+
+当前 HUB Docker 最新 Latest 版本 2026.188
+Docker 镜像版本 2026.188 以下需要更新镜像！
+
 ## 2026.187
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.187) · 2026-12-17
