@@ -4,6 +4,22 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 2026.183
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.183) · 2026-12-17
+
+### ✨ 新功能
+
+- OpenAI 兼容 API 可自动获取模型列表，支持下拉选择、刷新和手动填写。
+
+### 🐛 修复
+
+- 修复通过公网域名访问 NGi 时，演员和作品的 Emby 链接仍指向内网 IP 的问题。
+
+### 👑 PRO 版本
+
+- PRO 版新增手动任务 API，其他应用可用密钥提交文件或目录并查询任务进度。
+
 ## 2026.182
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.182) · 2026-12-16
