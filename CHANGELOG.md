@@ -4,6 +4,15 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 2026.190
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.190) · 2026-12-18
+
+### 🐛 修复
+
+- 修复 Petite18.2026.12.04-4K 这类欧美文件名丢失日期、无法刮削的问题。
+- 从重名演员管理查看演员详情后，返回时会回到原来的页码和演员。
+
 ## 2026.189
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.189) · 2026-12-17
