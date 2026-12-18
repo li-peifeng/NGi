@@ -4,6 +4,14 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 2026.191
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.191) · 2026-12-18
+
+### ✨ 新功能
+
+- 演员自定义映射支持添加、修改和删除别名，后续刮削时可按别名匹配自定义演员名。
+
 ## 2026.190
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.190) · 2026-12-18
