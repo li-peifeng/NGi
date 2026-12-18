@@ -4,6 +4,14 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 2026.192
+
+[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.192) · 2026-12-18
+
+### ✨ 新功能
+
+- 系统设置新增文件权限管理，默认关闭。可自动设置文件和目录的所有者、用户组及读写权限，分栏查看权限测试结果，预检后可批量修正已有文件。
+
 ## 2026.191
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.191) · 2026-12-18
