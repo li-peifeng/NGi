@@ -4,6 +4,28 @@
 
 [应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
 
+## 2026.193
+
+[Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=2026.193) · 2026-12-21
+
+### ✨ 新功能
+
+- 官方字幕仓库首次同步后可离线搜索和提取字幕，每 6 小时检查更新。在「设置 → 字幕」可查看同步状态和占用空间，也可立即同步。
+
+### 🐛 修复
+
+- 修复在 Mac 上发布新版本时，已保存在钥匙串的官方字幕仓库凭证无法读取的问题。
+- 修复覆盖在线字幕时，写入失败可能丢失原字幕的问题。
+
+### ⚠️ 破坏性变更
+
+- 官方字幕仓库需要新版 Docker 镜像，升级请保留原数据挂载。首次同步会下载当前字幕库，请预留磁盘空间。
+
+### 👑 PRO 版本
+
+当前 HUB Docker 最新 Latest 版本 2026.193
+Docker 镜像版本 2026.193 以下需要更新镜像！
+
 ## 2026.192
 
 [应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.192) · 2026-12-18
