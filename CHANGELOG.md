@@ -4,6 +4,19 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2026.195
+
+[Docker 镜像](https://hub.docker.com/r/leolitaly/yori/tags?name=2026.195) · 2026-12-22
+
+### 🐛 修复
+
+- 修复智能答疑在自动核对设置说明时找不到已发布版本的问题。
+
+### 👑 PRO 版本
+
+当前 HUB Docker 最新 Latest 版本 2026.195
+Docker 镜像版本 2026.195 以下需要更新镜像！
+
 ## 2026.194
 
 [Docker 镜像](https://hub.docker.com/r/leolitaly/yori/tags?name=2026.194) · 2026-12-22
