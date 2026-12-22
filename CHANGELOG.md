@@ -4,6 +4,14 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2026.197
+
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.197) · 2026-12-22
+
+### 🐛 修复
+
+- 任务数据库中的旧 `ngi_` 表、视图、索引和触发器会自动改用 `yori_` 前缀，保留已有任务和日志。
+
 ## 2026.196
 
 [应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.196) · 2026-12-22 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/yori/tags?name=2026.196) · 2026-12-22
