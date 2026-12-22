@@ -1,12 +1,37 @@
-# MDC-NGi 更新日志
+# Yori 更新日志
 
 从新到旧收录应用更新、Docker 镜像和可查证的早期版本。相邻版本的重复变更保留在先发布的版本，每版的发布入口和独有变化都保留。日期按 Europe/Rome 显示。
 
-[应用发布页](https://github.com/li-peifeng/NGi/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
+[应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/mdc-ngi/tags) · [部署说明](README.md#部署)
+
+## 2026.194
+
+[Docker 镜像](https://hub.docker.com/r/leolitaly/yori/tags?name=2026.194) · 2026-12-22
+
+### ✨ 新功能
+
+- 应用更新、使用指南、智能答疑、插件和官方字幕已切换到 Yori 的新仓库地址，原有字幕缓存可继续使用。
+- Yori 换上紫橙色新标志，导航栏、浏览器和手机图标同步更新。登录页显示「你的专属智能媒体资源库」。
+- NGi 更名为 Yori。更新镜像时沿用原来的数据目录，即可保留账号、设置和刮削记录。
+
+### 🐛 修复
+
+- 手动上传较大的更新包时，如果需要先升级基础镜像，页面会明确提示，避免误报服务暂不可用。
+- 修复高清横图只能用作缩略图时，部分影片整理失败的问题。
+- 修复部分旧任务无法读取分集和字幕信息，以及恢复整理时封面选择可能变化的问题。
+- 视频检测和图片裁剪提示现在会说明分辨率标签和 JPEG 质量的计算规则。
+- 修复字幕同步结束后，页面偶尔仍显示正在初始化或同步中的问题。
+- 修复同时上传两张较大头像时，明亮模式头像可能保存失败的问题。
+- 修复官方字幕仓库首次同步时看不到进度的问题。现在可查看已下载大小、用时和当前步骤，连接中断后会自动刷新状态。
+
+### 👑 PRO 版本
+
+当前 HUB Docker 最新 Latest 版本 2026.194
+Docker 镜像版本 2026.194 以下需要更新镜像！
 
 ## 2026.193
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.193) · 2026-12-21 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=2026.193) · 2026-12-21
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.193) · 2026-12-21 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=2026.193) · 2026-12-21
 
 ### ✨ 新功能
 
@@ -14,6 +39,7 @@
 
 ### 🐛 修复
 
+- 修复在 Mac 上发布新版本时，已保存在钥匙串的官方字幕仓库凭证无法读取的问题。
 - 修复覆盖在线字幕时，写入失败可能丢失原字幕的问题。
 
 ### ⚠️ 破坏性变更
@@ -27,7 +53,7 @@ Docker 镜像版本 2026.193 以下需要更新镜像！
 
 ## 2026.192
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.192) · 2026-12-18
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.192) · 2026-12-18
 
 ### ✨ 新功能
 
@@ -35,7 +61,7 @@ Docker 镜像版本 2026.193 以下需要更新镜像！
 
 ## 2026.191
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.191) · 2026-12-18
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.191) · 2026-12-18
 
 ### ✨ 新功能
 
@@ -43,7 +69,7 @@ Docker 镜像版本 2026.193 以下需要更新镜像！
 
 ## 2026.190
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.190) · 2026-12-18
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.190) · 2026-12-18
 
 ### 🐛 修复
 
@@ -52,7 +78,7 @@ Docker 镜像版本 2026.193 以下需要更新镜像！
 
 ## 2026.189
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.189) · 2026-12-17
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.189) · 2026-12-17
 
 ### 🐛 修复
 
@@ -60,7 +86,7 @@ Docker 镜像版本 2026.193 以下需要更新镜像！
 
 ## 2026.188
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.188) · 2026-12-17 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=2026.188) · 2026-12-17
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.188) · 2026-12-17 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=2026.188) · 2026-12-17
 
 ### 🐛 修复
 
@@ -74,7 +100,7 @@ Docker 镜像版本 2026.188 以下需要更新镜像！
 
 ## 2026.187
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.187) · 2026-12-17
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.187) · 2026-12-17
 
 ### ✨ 新功能
 
@@ -86,7 +112,7 @@ Docker 镜像版本 2026.188 以下需要更新镜像！
 
 ## 2026.186
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.186) · 2026-12-17
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.186) · 2026-12-17
 
 ### ✨ 新功能
 
@@ -102,7 +128,7 @@ Docker 镜像版本 2026.188 以下需要更新镜像！
 
 ## 2026.185
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.185) · 2026-12-17
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.185) · 2026-12-17
 
 ### 🐛 修复
 
@@ -110,7 +136,7 @@ Docker 镜像版本 2026.188 以下需要更新镜像！
 
 ## 2026.184
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.184) · 2026-12-17
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.184) · 2026-12-17
 
 ### 🐛 修复
 
@@ -118,7 +144,7 @@ Docker 镜像版本 2026.188 以下需要更新镜像！
 
 ## 2026.183
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.183) · 2026-12-17
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.183) · 2026-12-17
 
 ### ✨ 新功能
 
@@ -134,7 +160,7 @@ Docker 镜像版本 2026.188 以下需要更新镜像！
 
 ## 2026.182
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.182) · 2026-12-16
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.182) · 2026-12-16
 
 ### ✨ 新功能
 
@@ -149,7 +175,7 @@ Docker 镜像版本 2026.188 以下需要更新镜像！
 
 ## 2026.181
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.181) · 2026-12-16
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.181) · 2026-12-16
 
 ### 🐛 修复
 
@@ -157,7 +183,7 @@ Docker 镜像版本 2026.188 以下需要更新镜像！
 
 ## 2026.180
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.180) · 2026-12-16
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.180) · 2026-12-16
 
 ### 🐛 修复
 
@@ -166,7 +192,7 @@ Docker 镜像版本 2026.188 以下需要更新镜像！
 
 ## 2026.179
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.179) · 2026-12-15 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=2026.179) · 2026-12-15
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.179) · 2026-12-15 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=2026.179) · 2026-12-15
 
 ### 🐛 修复
 
@@ -180,7 +206,7 @@ Docker 镜像版本 2026.179 以下需要更新镜像！
 
 ## 2026.178
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.178) · 2026-12-15
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.178) · 2026-12-15
 
 ### ✨ 新功能
 
@@ -188,7 +214,7 @@ Docker 镜像版本 2026.179 以下需要更新镜像！
 
 ## 2026.177
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.177) · 2026-12-15 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=2026.177) · 2026-12-15
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.177) · 2026-12-15 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=2026.177) · 2026-12-15
 
 ### ✨ 新功能
 
@@ -210,7 +236,7 @@ Docker 镜像版本 2026.177 以下需要更新镜像！
 
 ## 2026.176
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.176) · 2026-12-15 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=2026.176) · 2026-12-15
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.176) · 2026-12-15 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=2026.176) · 2026-12-15
 
 ### ✨ 新功能
 
@@ -231,7 +257,7 @@ Docker 镜像版本 2026.176 以下需要更新镜像！
 
 ## 2026.175
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.175) · 2026-12-15
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.175) · 2026-12-15
 
 ### 🐛 修复
 
@@ -242,7 +268,7 @@ Docker 镜像版本 2026.176 以下需要更新镜像！
 
 ## 2026.173
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.173) · 2026-12-14
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.173) · 2026-12-14
 
 ### ✨ 新功能
 
@@ -250,7 +276,7 @@ Docker 镜像版本 2026.176 以下需要更新镜像！
 
 ## 2026.172
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.172) · 2026-12-14
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.172) · 2026-12-14
 
 ### ✨ 新功能
 
@@ -259,7 +285,7 @@ Docker 镜像版本 2026.176 以下需要更新镜像！
 
 ## 2026.171
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v2026.171) · 2026-12-14 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=2026.171) · 2026-12-14
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.171) · 2026-12-14 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=2026.171) · 2026-12-14
 
 ### ✨ 新功能
 
@@ -278,7 +304,7 @@ Docker 镜像版本 2026.171 以下需要更新镜像！
 
 ## 26.12.14.1
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.14.1) · 2026-12-14
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.14.1) · 2026-12-14
 
 ### ✨ 新功能
 
@@ -293,7 +319,7 @@ Docker 镜像版本 2026.171 以下需要更新镜像！
 
 ## 26.12.14
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.14) · 2026-12-14
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.14) · 2026-12-14
 
 ### 🐛 修复
 
@@ -302,7 +328,7 @@ Docker 镜像版本 2026.171 以下需要更新镜像！
 
 ## 26.12.13.2
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.13.2) · 2026-12-13
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.13.2) · 2026-12-13
 
 ### ✨ 新功能
 
@@ -317,7 +343,7 @@ Docker 镜像版本 2026.171 以下需要更新镜像！
 
 ## 26.12.13.1
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.13.1) · 2026-12-13
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.13.1) · 2026-12-13
 
 ### ✨ 新功能
 
@@ -329,7 +355,7 @@ Docker 镜像版本 2026.171 以下需要更新镜像！
 
 ## 26.12.13
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.13) · 2026-12-13
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.13) · 2026-12-13
 
 ### ✨ 新功能
 
@@ -342,7 +368,7 @@ Docker 镜像版本 2026.171 以下需要更新镜像！
 
 ## 26.12.12.1
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.12.1) · 2026-12-12
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.12.1) · 2026-12-12
 
 ### ✨ 新功能
 
@@ -355,7 +381,7 @@ Docker 镜像版本 2026.171 以下需要更新镜像！
 
 ## 26.12.12
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.12) · 2026-12-12
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.12) · 2026-12-12
 
 ### ✨ 新功能
 
@@ -364,7 +390,7 @@ Docker 镜像版本 2026.171 以下需要更新镜像！
 
 ## 26.12.11.2
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.11.2) · 2026-12-11
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.11.2) · 2026-12-11
 
 ### 🐛 修复
 
@@ -372,7 +398,7 @@ Docker 镜像版本 2026.171 以下需要更新镜像！
 
 ## 26.12.11.1
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.11.1) · 2026-12-11
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.11.1) · 2026-12-11
 
 ### ✨ 新功能
 
@@ -386,7 +412,7 @@ Docker 镜像版本 2026.171 以下需要更新镜像！
 
 ## 26.12.11
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.11) · 2026-12-11
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.11) · 2026-12-11
 
 ### 🐛 修复
 
@@ -394,7 +420,7 @@ Docker 镜像版本 2026.171 以下需要更新镜像！
 
 ## 26.12.10.3
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.10.3) · 2026-12-10
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.10.3) · 2026-12-10
 
 ### ✨ 新功能
 
@@ -416,7 +442,7 @@ Docker 镜像版本 2026.171 以下需要更新镜像！
 
 ## 26.12.10.2
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.10.2) · 2026-12-10
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.10.2) · 2026-12-10
 
 ### ✨ 新功能
 
@@ -432,7 +458,7 @@ Docker 镜像版本 2026.171 以下需要更新镜像！
 
 ## 26.12.10.1
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.10.1) · 2026-12-10
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.10.1) · 2026-12-10
 
 ### 🐛 修复
 
@@ -446,7 +472,7 @@ Docker 镜像版本 2026.171 以下需要更新镜像！
 
 ## 26.12.10
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.10) · 2026-12-10
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.10) · 2026-12-10
 
 ### ✨ 新功能
 
@@ -490,7 +516,7 @@ Docker 镜像版本 2026.171 以下需要更新镜像！
 
 ## 26.12.09.3
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.09.3) · 2026-12-09
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.09.3) · 2026-12-09
 
 ### 🐛 修复
 
@@ -498,7 +524,7 @@ Docker 镜像版本 2026.171 以下需要更新镜像！
 
 ## 26.12.09.2
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.09.2) · 2026-12-09
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.09.2) · 2026-12-09
 
 ### 🐛 修复
 
@@ -506,7 +532,7 @@ Docker 镜像版本 2026.171 以下需要更新镜像！
 
 ## 26.12.09.1
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.09.1) · 2026-12-09
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.09.1) · 2026-12-09
 
 ### 🐛 修复
 
@@ -514,7 +540,7 @@ Docker 镜像版本 2026.171 以下需要更新镜像！
 
 ## 26.12.09
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.09) · 2026-12-09 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.12.09) · 2026-12-09
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.09) · 2026-12-09 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.12.09) · 2026-12-09
 
 ### 🐛 修复
 
@@ -527,7 +553,7 @@ Docker 镜像版本 26.12.09 以下需要更新镜像！
 
 ## 26.12.08.5
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.08.5) · 2026-12-08 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.12.08.5) · 2026-12-08
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.08.5) · 2026-12-08 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.12.08.5) · 2026-12-08
 
 ### 👑 PRO 版本
 
@@ -536,7 +562,7 @@ Docker 镜像版本 26.12.08.5 以下需要更新镜像！
 
 ## 26.12.08.3
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.08.3) · 2026-12-08 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.12.08.3) · 2026-12-08
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.08.3) · 2026-12-08 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.12.08.3) · 2026-12-08
 
 ### 👑 PRO 版本
 
@@ -556,7 +582,7 @@ Docker 镜像版本 26.12.08.2 以下需要更新镜像！
 
 ## 26.12.08.1
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.08.1) · 2026-12-08
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.08.1) · 2026-12-08
 
 ### ✨ 新功能
 
@@ -571,7 +597,7 @@ Docker 镜像版本 26.12.08.2 以下需要更新镜像！
 
 ## 26.12.08
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.08) · 2026-12-08 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.12.08) · 2026-12-08
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.08) · 2026-12-08 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.12.08) · 2026-12-08
 
 ### ✨ 新功能
 
@@ -597,7 +623,7 @@ Docker 镜像版本 26.12.08 以下需要更新镜像！
 
 ## 26.12.07
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.07) · 2026-12-07
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.07) · 2026-12-07
 
 ### ✨ 新功能
 
@@ -616,7 +642,7 @@ Docker 镜像版本 26.12.08 以下需要更新镜像！
 
 ## 26.12.06.2
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.06.2) · 2026-12-06
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.06.2) · 2026-12-06
 
 ### 🐛 修复
 
@@ -625,7 +651,7 @@ Docker 镜像版本 26.12.08 以下需要更新镜像！
 
 ## 26.12.06.1
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.06.1) · 2026-12-06 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.12.06.1) · 2026-12-06
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.06.1) · 2026-12-06 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.12.06.1) · 2026-12-06
 
 ### 👑 PRO 版本
 
@@ -634,7 +660,7 @@ Docker 镜像版本 26.12.06.1 以下需要更新镜像！
 
 ## 26.12.06
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.06) · 2026-12-06
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.06) · 2026-12-06
 
 ### ✨ 新功能
 
@@ -661,7 +687,7 @@ Docker 镜像版本 26.12.06.1 以下需要更新镜像！
 
 ## 26.12.05.3
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.05.3) · 2026-12-05
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.05.3) · 2026-12-05
 
 ### ✨ 新功能
 
@@ -669,7 +695,7 @@ Docker 镜像版本 26.12.06.1 以下需要更新镜像！
 
 ## 26.12.05.2
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.05.2) · 2026-12-05
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.05.2) · 2026-12-05
 
 ### ✨ 新功能
 
@@ -683,7 +709,7 @@ Docker 镜像版本 26.12.06.1 以下需要更新镜像！
 
 ## 26.12.05.1
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.05.1) · 2026-12-05
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.05.1) · 2026-12-05
 
 ### ✨ 新功能
 
@@ -698,7 +724,7 @@ Docker 镜像版本 26.12.06.1 以下需要更新镜像！
 
 ## 26.12.05
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.05) · 2026-12-05
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.05) · 2026-12-05
 
 ### 🐛 修复
 
@@ -707,7 +733,7 @@ Docker 镜像版本 26.12.06.1 以下需要更新镜像！
 
 ## 26.12.04.2
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.04.2) · 2026-12-04
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.04.2) · 2026-12-04
 
 ### 🐛 修复
 
@@ -715,7 +741,7 @@ Docker 镜像版本 26.12.06.1 以下需要更新镜像！
 
 ## 26.12.04.1
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.04.1) · 2026-12-04
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.04.1) · 2026-12-04
 
 ### 🐛 修复
 
@@ -729,7 +755,7 @@ Docker 镜像版本 26.12.06.1 以下需要更新镜像！
 
 ## 26.12.04
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.04) · 2026-12-04
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.04) · 2026-12-04
 
 ### 🐛 修复
 
@@ -738,7 +764,7 @@ Docker 镜像版本 26.12.06.1 以下需要更新镜像！
 
 ## 26.12.03.3
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.03.3) · 2026-12-03
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.03.3) · 2026-12-03
 
 ### ✨ 新功能
 
@@ -755,7 +781,7 @@ Docker 镜像版本 26.12.06.1 以下需要更新镜像！
 
 ## 26.12.03.2
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.03.2) · 2026-12-03
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.03.2) · 2026-12-03
 
 ### 🐛 修复
 
@@ -764,7 +790,7 @@ Docker 镜像版本 26.12.06.1 以下需要更新镜像！
 
 ## 26.12.03.1
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.03.1) · 2026-12-03
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.03.1) · 2026-12-03
 
 ### ✨ 新功能
 
@@ -785,7 +811,7 @@ Docker 镜像版本 26.12.06.1 以下需要更新镜像！
 
 ## 26.12.03
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.03) · 2026-12-03
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.03) · 2026-12-03
 
 ### 🐛 修复
 
@@ -800,7 +826,7 @@ Docker 镜像版本 26.12.06.1 以下需要更新镜像！
 
 ## 26.12.02.4
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.02.4) · 2026-12-02
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.02.4) · 2026-12-02
 
 ### 🐛 修复
 
@@ -809,7 +835,7 @@ Docker 镜像版本 26.12.06.1 以下需要更新镜像！
 
 ## 26.12.02.3
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.02.3) · 2026-12-02
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.02.3) · 2026-12-02
 
 ### 🐛 修复
 
@@ -817,7 +843,7 @@ Docker 镜像版本 26.12.06.1 以下需要更新镜像！
 
 ## 26.12.02.2
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.02.2) · 2026-12-02
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.02.2) · 2026-12-02
 
 ### ✨ 新功能
 
@@ -829,7 +855,7 @@ Docker 镜像版本 26.12.06.1 以下需要更新镜像！
 
 ## 26.12.02.1
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.02.1) · 2026-12-02
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.02.1) · 2026-12-02
 
 ### 🐛 修复
 
@@ -843,7 +869,7 @@ Docker 镜像版本 26.12.06.1 以下需要更新镜像！
 
 ## 26.12.02
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.02) · 2026-12-02
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.02) · 2026-12-02
 
 ### ✨ 新功能
 
@@ -858,7 +884,7 @@ Docker 镜像版本 26.12.06.1 以下需要更新镜像！
 
 ## 26.12.01.2
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.01.2) · 2026-12-01
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.01.2) · 2026-12-01
 
 ### ✨ 新功能
 
@@ -898,7 +924,7 @@ Docker 镜像版本 26.12.06.1 以下需要更新镜像！
 
 ## 26.12.01.1
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.01.1) · 2026-12-01
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.01.1) · 2026-12-01
 
 ### ✨ 新功能
 
@@ -920,7 +946,7 @@ Docker 镜像版本 26.12.06.1 以下需要更新镜像！
 
 ## 26.12.01
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.12.01) · 2026-12-01
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.12.01) · 2026-12-01
 
 ### ✨ 新功能
 
@@ -936,7 +962,7 @@ Docker 镜像版本 26.12.06.1 以下需要更新镜像！
 
 ## 26.11.30.2
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.30.2) · 2026-11-30
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.11.30.2) · 2026-11-30
 
 ### ✨ 新功能
 
@@ -948,7 +974,7 @@ Docker 镜像版本 26.12.06.1 以下需要更新镜像！
 
 ## 26.11.30.1
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.30.1) · 2026-11-30
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.11.30.1) · 2026-11-30
 
 ### ✨ 新功能
 
@@ -968,7 +994,7 @@ Docker 镜像版本 26.12.06.1 以下需要更新镜像！
 
 ## 26.11.30
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.30) · 2026-11-30 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.11.30) · 2026-11-30
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.11.30) · 2026-11-30 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.11.30) · 2026-11-30
 
 ### 🐛 修复
 
@@ -981,7 +1007,7 @@ Docker 镜像版本 26.11.30 以下需要更新镜像！
 
 ## 26.11.29.3
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.29.3) · 2026-11-29
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.11.29.3) · 2026-11-29
 
 ### ✨ 新功能
 
@@ -993,7 +1019,7 @@ Docker 镜像版本 26.11.30 以下需要更新镜像！
 
 ## 26.11.29.1
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.29.1) · 2026-11-29
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.11.29.1) · 2026-11-29
 
 ### ✨ 新功能
 
@@ -1009,7 +1035,7 @@ Docker 镜像版本 26.11.30 以下需要更新镜像！
 
 ## 26.11.29
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.29) · 2026-11-29 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.11.29) · 2026-11-29
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.11.29) · 2026-11-29 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.11.29) · 2026-11-29
 
 ### ✨ 新功能
 
@@ -1045,13 +1071,13 @@ Docker 镜像版本 26.11.29 以下需要更新镜像！
 
 ## 26.11.28.1
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.28.1) · 2026-11-28
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.11.28.1) · 2026-11-28
 
 变更已在上一版本列出。
 
 ## 26.11.28
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.28) · 2026-11-28 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.11.28) · 2026-11-28
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.11.28) · 2026-11-28 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.11.28) · 2026-11-28
 
 ### ✨ 新功能
 
@@ -1073,7 +1099,7 @@ Docker 镜像版本 26.11.28 以下需要更新镜像！
 
 ## 26.11.27.2
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.27.2) · 2026-11-27
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.11.27.2) · 2026-11-27
 
 ### ✨ 新功能
 
@@ -1085,7 +1111,7 @@ Docker 镜像版本 26.11.28 以下需要更新镜像！
 
 ## 26.11.27.1
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.27.1) · 2026-11-27
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.11.27.1) · 2026-11-27
 
 ### 🐛 修复
 
@@ -1099,7 +1125,7 @@ Docker 镜像版本 26.11.28 以下需要更新镜像！
 
 ## 26.11.27
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.27) · 2026-11-27
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.11.27) · 2026-11-27
 
 ### 🐛 修复
 
@@ -1121,7 +1147,7 @@ Docker 镜像版本 26.11.28 以下需要更新镜像！
 
 ## 26.11.26.1
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.26.1) · 2026-11-26
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.11.26.1) · 2026-11-26
 
 ### ✨ 新功能
 
@@ -1143,7 +1169,7 @@ Docker 镜像版本 26.11.28 以下需要更新镜像！
 
 ## 26.11.26
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.26) · 2026-11-26 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.11.26) · 2026-11-26
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.11.26) · 2026-11-26 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.11.26) · 2026-11-26
 
 ### 🐛 修复
 
@@ -1169,7 +1195,7 @@ Docker 镜像版本 26.11.26 以下需要更新镜像！
 
 ## 26.11.25.8
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.25.8) · 2026-11-25 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.11.25.8) · 2026-11-25
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.11.25.8) · 2026-11-25 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.11.25.8) · 2026-11-25
 
 ### ✨ 新功能
 
@@ -1196,7 +1222,7 @@ Docker 镜像版本 26.11.25.8 以下需要更新镜像！
 
 ## 26.11.25.5
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.25.5) · 2026-11-25 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.11.25.5) · 2026-11-25
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.11.25.5) · 2026-11-25 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.11.25.5) · 2026-11-25
 
 ### 🐛 修复
 
@@ -1209,7 +1235,7 @@ Docker 镜像版本 26.11.25.5 以下需要更新镜像！
 
 ## 26.11.25.3
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.25.3) · 2026-11-25
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.11.25.3) · 2026-11-25
 
 ### 🐛 修复
 
@@ -1232,7 +1258,7 @@ Docker 镜像版本 26.11.25.5 以下需要更新镜像！
 
 ## 26.11.25.2
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.25.2) · 2026-11-25
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.11.25.2) · 2026-11-25
 
 ### ✨ 新功能
 
@@ -1251,7 +1277,7 @@ Docker 镜像版本 26.11.25.5 以下需要更新镜像！
 
 ## 26.11.25
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.25) · 2026-11-25 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.11.25) · 2026-11-25
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.11.25) · 2026-11-25 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.11.25) · 2026-11-25
 
 ### ✨ 新功能
 
@@ -1301,7 +1327,7 @@ Docker 镜像版本 26.11.25 以下需要更新镜像！
 
 ## 26.11.24
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.24) · 2026-11-24 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.11.24) · 2026-11-24
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.11.24) · 2026-11-24 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.11.24) · 2026-11-24
 
 ### ✨ 新功能
 
@@ -1314,13 +1340,13 @@ Docker 镜像版本 26.11.24 以下需要更新镜像！
 
 ## 26.11.23.5
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.23.5) · 2026-11-23
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.11.23.5) · 2026-11-23
 
 变更已在上一版本列出。
 
 ## 26.11.23.3
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.23.3) · 2026-11-23
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.11.23.3) · 2026-11-23
 
 ### ✨ 新功能
 
@@ -1337,7 +1363,7 @@ Docker 镜像版本 26.11.24 以下需要更新镜像！
 
 ## 26.11.23.2
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.23.2) · 2026-11-23
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.11.23.2) · 2026-11-23
 
 ### ✨ 新功能
 
@@ -1388,7 +1414,7 @@ Docker 镜像版本 26.11.23 以下需要更新镜像！
 
 ## 26.11.23.1
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.23.1) · 2026-11-23
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.11.23.1) · 2026-11-23
 
 ### ⚠️ 破坏性变更
 
@@ -1398,7 +1424,7 @@ Docker 镜像版本 26.11.23 以下需要更新镜像！
 
 ## 26.11.23
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.23) · 2026-11-23 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.11.23) · 2026-11-23
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.11.23) · 2026-11-23 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.11.23) · 2026-11-23
 
 ### 🐛 修复
 
@@ -1417,7 +1443,7 @@ Docker 镜像版本 26.11.23 以下需要更新镜像！
 
 ## 26.11.22.4
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.22.4) · 2026-11-22
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.11.22.4) · 2026-11-22
 
 ### ✨ 新功能
 
@@ -1430,7 +1456,7 @@ Docker 镜像版本 26.11.23 以下需要更新镜像！
 
 ## 26.11.22.3
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.22.3) · 2026-11-22
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.11.22.3) · 2026-11-22
 
 ### 🐛 修复
 
@@ -1439,7 +1465,7 @@ Docker 镜像版本 26.11.23 以下需要更新镜像！
 
 ## 26.11.22.2
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.22.2) · 2026-11-22
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.11.22.2) · 2026-11-22
 
 ### ✨ 新功能
 
@@ -1453,7 +1479,7 @@ Docker 镜像版本 26.11.23 以下需要更新镜像！
 
 ## 26.11.22.1
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.22.1) · 2026-11-22
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.11.22.1) · 2026-11-22
 
 ### 🐛 修复
 
@@ -1461,7 +1487,7 @@ Docker 镜像版本 26.11.23 以下需要更新镜像！
 
 ## 26.11.22
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.22) · 2026-11-22
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.11.22) · 2026-11-22
 
 ### ✨ 新功能
 
@@ -1482,7 +1508,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.11.21
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.11.21) · 2026-11-21 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.11.21) · 2026-11-21
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.11.21) · 2026-11-21 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.11.21) · 2026-11-21
 
 ### 🐛 修复
 
@@ -1496,7 +1522,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.9.9
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.9.9) · 2026-11-21
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.9.9) · 2026-11-21
 
 ### 🐛 修复
 
@@ -1506,7 +1532,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.9.8
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.9.8) · 2026-11-21
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.9.8) · 2026-11-21
 
 ### ✨ 新功能
 
@@ -1519,7 +1545,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.9.7
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.9.7) · 2026-11-20
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.9.7) · 2026-11-20
 
 ### 🐛 修复
 
@@ -1527,7 +1553,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.9.6
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.9.6) · 2026-11-20
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.9.6) · 2026-11-20
 
 ### ✨ 新功能
 
@@ -1543,7 +1569,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.9.5
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.9.5) · 2026-11-20
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.9.5) · 2026-11-20
 
 ### ✨ 新功能
 
@@ -1561,7 +1587,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.9.3
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.9.3) · 2026-11-20
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.9.3) · 2026-11-20
 
 ### ✨ 新功能
 
@@ -1588,19 +1614,19 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.9.2
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.9.2) · 2026-11-19
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.9.2) · 2026-11-19
 
 注意：版本 26.9.0 以下需更新镜像，当前 Docker 最新版本镜像 26.9.1
 
 ## 26.9.1
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.9.1) · 2026-11-19 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.9.1) · 2026-11-19
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.9.1) · 2026-11-19 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.9.1) · 2026-11-19
 
 注意：版本 26.9.1 以下需更新镜像，当前 Docker 最新版本镜像 26.9.1
 
 ## 26.9.0
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.9.0) · 2026-11-19 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.9.0) · 2026-11-19
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.9.0) · 2026-11-19 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.9.0) · 2026-11-19
 
 - 更新页面新增「手动更新」，可上传更新包和对应的签名清单安装新版本（需新版基础镜像）
 - 演员默认只保留明确标为女性的人，可开启「男演员和未知」，筛选后没有演员时显示「未知演员」
@@ -1618,14 +1644,14 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.8.3
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.8.3) · 2026-11-18
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.8.3) · 2026-11-18
 
 - 修复多个同名不同格式的原视频共用一个 STRM 时，已有目标文件导致洗版失败的问题
 - 修复已识别为 LTX 的任务在刮削过程中显示为「有码」的问题
 
 ## 26.8.2
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.8.2) · 2026-11-18
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.8.2) · 2026-11-18
 
 - 加快 Emby 洗版的旧版检查，避免逐个访问无关的历史文件，任务日志会显示各步骤耗时
 - 主题新增「自动」选项，自动跟随系统的明暗设置
@@ -1633,7 +1659,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.8.1
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.8.1) · 2026-11-18
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.8.1) · 2026-11-18
 
 - 添加多种配色主题，适配明/暗风格主题
 - 页面和弹窗采用轻量新拟态风格
@@ -1644,7 +1670,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.8.0
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.8.0) · 2026-11-18 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.8.0) · 2026-11-18
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.8.0) · 2026-11-18 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.8.0) · 2026-11-18
 
 - 优化各页面和弹窗 UI，统一深浅色、导航布局与按钮样式
 - 登录页新增密码重置弹窗，可从数据目录获取临时密码，10 分钟内有效
@@ -1653,7 +1679,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.7.8
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.7.8) · 2026-11-17
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.7.8) · 2026-11-17
 
 - 降低多线程刮削的 CPU 和内存占用
 - 备份先压缩再加密，最大 10 GB；导入分段处理并显示进度
@@ -1663,7 +1689,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.7.7
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.7.7) · 2026-11-17
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.7.7) · 2026-11-17
 
 - 预告片改为连续未收到数据才超时，避免持续下载时被预告片超时设置中断
 - 修复一百多兆的预告片无法下载的问题，预告片独立支持最高 1G
@@ -1680,14 +1706,14 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.7.6
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.7.6) · 2026-11-17
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.7.6) · 2026-11-17
 
 - 洗版默认只比较原视频大小，分辨率和帧率可按需开启。
 - 洗版优先复用 NFO、Emby 的媒体信息，缺失时读取已映射的 CD2 原片，分别核对多版本和分集。
 
 ## 26.7.5
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.7.5) · 2026-11-16
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.7.5) · 2026-11-16
 
 - 新增 CD2 文件操作：刮削、整理和洗版可通过 CD2 保存图片、NFO 和字幕，并完成文件复制、移动、删除、回收和恢复。
 - 合并 CD2 连接与 STRM 原视频联动设置，优化电脑和手机上的排版。
@@ -1696,7 +1722,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.7.3
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.7.3) · 2026-11-14
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.7.3) · 2026-11-14
 
 - 修复 CD2 等挂载目录在重试刮削、覆盖已有图片时，因不允许复制旧图权限而保存失败的问题
 - 源插件在来源优先级、字段优先级及屏蔽来源中显示插件名称，支持全局、手动任务和监控目录，不再显示 `Plugin_` 前缀
@@ -1704,7 +1730,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.7.2
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.7.2) · 2026-11-14
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.7.2) · 2026-11-14
 
 - 修复 Emby 查询旧 STRM、实体视频整理到独立原片目录时，同路径旧原片未被识别而在创建目录阶段停止的问题；相对目录联动先核对所选库、唯一原片及共享引用，再按洗版优先级替换。旧原片和关联 STRM 先保留恢复副本，新版整组输出成功后按设置回收／删除，失败恢复旧版；保留活动占用、分集完整性和目录范围检查，无需开启视频覆盖
 - 修复 JSON 源插件搜索候选番号区分大小写的问题，例如网页返回 `adn-151`、任务番号为 `ADN-151` 时可正常匹配；继续完整核对号码，避免误选其他影片
@@ -1713,7 +1739,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.7.1
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.7.1) · 2026-11-14
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.7.1) · 2026-11-14
 
 - 数据源管理页底部保存按钮上方新增“管理源插件”入口，可在页面导入并校验 JSON、安装／更新、回退及移除规则
 - 支持外置 JSON 刮削源插件：新来源可独立安装、更新和回退，重启后生效，无需重编前后端；自动加入来源选择与独立配置，默认关闭并保留原优先级，支持单源、多源、自动采集、批量任务及 NFO 输出；JavArchive 改用可外置更新的规则，数据源页显示插件版本及加载错误
@@ -1722,7 +1748,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.7.0
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.7.0) · 2026-11-13 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.7.0) · 2026-11-13
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.7.0) · 2026-11-13 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.7.0) · 2026-11-13
 
 - OpenAI 相关配置新增“本地 Codex CLI”调用方式
 - Codex 模型支持自动读取账号列表并直接选择，保留手动填写和刷新；CLI 支持在页面独立安装、检查更新及回退，程序沿用数据卷保存，无需为 CLI 升级反复更新镜像；“ChatGPT 登录”和“CLI 版本”卡片宽屏同排、窄屏换行，统一标题、状态徽标、说明和底部按钮样式
@@ -1740,7 +1766,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.6.9
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.6.9) · 2026-11-13
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.6.9) · 2026-11-13
 
 - 单任务操作新增“重新翻译”，列表操作菜单和详情页均可直接提交；按当前标题／简介设置仅更新原位置 NFO 和记录译文，可选强制使用全局配置，视频、目录、图片及字幕保持不变
 - 修复开启洗版后源目录自动清理被跳过的问题：整组输出成功后，继续按小文件阈值、非白名单后缀和文件名黑名单清理残留，即使没有找到旧版也生效；保留视频及补充后缀的白名单保护，并按设置清理移动后的空目录
@@ -1750,7 +1776,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.6.8
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.6.8) · 2026-11-13
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.6.8) · 2026-11-13
 
 - 修复洗版版本优先级和媒体信息优先级中，上下移动及移除按钮的图标未居中问题
 - “重新整理”和“原地整理”模式新增“重新翻译”，按标题／简介翻译开关及当前翻译引擎处理已有记录；只勾选重新翻译时，仅更新原位置 NFO 和记录译文，保留视频、目录、图片、字幕及其他 NFO 信息，不重新刮削资料；重新整理需要移动时，先翻译再按新译文命名并随文件移动，翻译失败则在移动前停止
@@ -1760,7 +1786,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.6.7
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.6.7) · 2026-11-13
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.6.7) · 2026-11-13
 
 - 洗版图片遵循“覆盖图片”：开启时先回收同位置旧主图和剧照，再生成新版；关闭时允许复用，复用图片单独展示且不再算作清理失败。本次需要水印的主图始终重新生成，避免沿用旧版标记或重复叠加水印；替换的旧图片保留在回收目录，输出失败可恢复
 - NFO 配置底部新增“STRM 原片大小”，支持通过 CD2 挂载的文件属性获取原片字节数，按文件写入 NFO 并同步刮削记录；支持全局、监控目录和手动任务独立配置，不探测视频或访问播放链接，保持 STRM 内容原样。多分集分别保存，编辑元数据、重新整理和改名时保留有效大小，播放源变化后不再沿用旧值；读取失败时大小为未知，继续刮削。支持从“STRM 原视频联动”一键导入已保存的关联方式和两套映射，按全局、监控目录或手动任务当前生效范围读取，尊重洗版独立继承设置；不复制回收目录和联动开关，保存 NFO 配置后生效。
@@ -1780,26 +1806,26 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.6.6
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.6.6) · 2026-11-11
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.6.6) · 2026-11-11
 
 - 一些 UI 上的小调整优化
 
 ## 26.6.5
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.6.5) · 2026-11-11
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.6.5) · 2026-11-11
 
 - 手动指定详情网页时以网页返回的番号为准，任务、目录、文件名及 NFO 同步使用详情页番号；自动搜索保持番号匹配校验
 - 首页“队列 / 成功 / 失败”统计支持点击跳转到刮削记录，并自动筛选对应任务状态
 
 ## 26.6.3
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.6.3) · 2026-11-11
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.6.3) · 2026-11-11
 
 - 洗版只要求本次 NFO 成功输出，后续清理不再复核新版 NFO，允许 Emby 和插件正常修改；兼容已有成功输出凭据的洗版清理重试
 
 ## 26.6.2
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.6.2) · 2026-11-11
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.6.2) · 2026-11-11
 
 - 修复 Avbase 演员姓名混入序号及备注，避免目录和 NFO 出现数字演员
 - 超长目录及文件名截断后不再追加 `~...` 摘要；保留字节长度限制、版本和分集标记，截断重名时停止以保护已有文件
@@ -1808,7 +1834,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.6.1
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.6.1) · 2026-11-11
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.6.1) · 2026-11-11
 
 - 添加跨媒体库旧版洗版选项
 - 重新整理模式增加默认关闭的“进行洗版”选项
@@ -1816,7 +1842,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.6.0
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.6.0) · 2026-11-11
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.6.0) · 2026-11-11
 
 - 修复海报裁剪后分辨率相同、原图仅差少量像素时，来源优先级与内部校验不一致导致的 `Frozen Cover` 任务失败；已有图片读取失败时补充具体操作和文件路径
 - 优化独立数据源设置排版，筛选项、输入框和重试开关统一对齐，手机自动使用单列
@@ -1828,14 +1854,14 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.5.9
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.5.9) · 2026-11-11
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.5.9) · 2026-11-11
 
 - 重新整理新增“重新搜索匹配字幕”可选项，按字幕设置匹配本地字幕库或在线下载；字幕保存到所选跟随目录，原来无字幕时按水印设置为图片补加字幕水印
 - 刮削记录添加洗版筛选
 
 ## 26.5.8
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.5.8) · 2026-11-10
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.5.8) · 2026-11-10
 
 - 修复图片覆盖较大旧图被较小新图覆盖，但旧尾部未截断时的错误（未实际验证）
 - 修复 NFO 写入完成后任务挂起引发超时失败的问题
@@ -1843,38 +1869,38 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.5.7
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.5.7) · 2026-11-10 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.5.7) · 2026-11-10
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.5.7) · 2026-11-10 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.5.7) · 2026-11-10
 
 注意：版本 26.5.7 以下需更新镜像，当前 Docker 最新版本镜像 26.5.7
 
 ## 26.5.6
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.5.6) · 2026-11-10
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.5.6) · 2026-11-10
 
 - 源 JAVDB 添加登录选项，现在已经全面需要登录才能刮削了，请注册一个专门的小号来使用
 - 修复开启全局代理后 Docker 服务名访问失败的问题，内网直连规则自动识别本地服务短名称
 
 ## 26.5.5
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.5.5) · 2026-11-10
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.5.5) · 2026-11-10
 
 - 修复洗版设置里 Emby 设置刷新后丢失可读名称的问题
 
 ## 26.5.3
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.5.3) · 2026-11-10
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.5.3) · 2026-11-10
 
 - 修复洗版完成后写入首次刮削的问题
 
 ## 26.5.2
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.5.2) · 2026-11-10
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.5.2) · 2026-11-10
 
 - 洗版保留版本数设置为 0 时可以清理可替换的旧版，但新版优先级更低时会报洗版失败；保留上限为 3、尚有空位时，低优先级新版也会失败不会进入保留池
 
 ## 26.5.0
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.5.0) · 2026-11-09
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.5.0) · 2026-11-09
 
 - 强化洗版逻辑，加入自选标签及自定义组合优先级
 - 洗版使用独立设置标签
@@ -1882,7 +1908,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.4.1
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.4.1) · 2026-11-09
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.4.1) · 2026-11-09
 
 - 优化洗版提示
 - 重新刮削自动完成旧目录清理
@@ -1890,13 +1916,13 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.4.0
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.4.0) · 2026-11-09
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.4.0) · 2026-11-09
 
 变更已在上一版本列出。
 
 ## 26.3.9
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.3.9) · 2026-11-09
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.3.9) · 2026-11-09
 
 - 修复上传 PNG 图片时可能转换成 JPG 时错误的问题
 - 一些 UI 小瑕疵优化
@@ -1904,7 +1930,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.3.8
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.3.8) · 2026-11-08
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.3.8) · 2026-11-08
 
 - 加入洗版模式，初版（请谨慎开启）！
   - 可选分辨率、FPS、比新版更高的分辨率、比新版更大的文件或大小门槛，以及带字幕、普通破解、LTX；命中任意一项就保留
@@ -1916,7 +1942,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.3.6
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.3.6) · 2026-11-08 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.3.6) · 2026-11-08
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.3.6) · 2026-11-08 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.3.6) · 2026-11-08
 
 - 修复海报模式的显示留白问题
 - 修复不是分集提示中的 CD? 错误提示
@@ -1926,7 +1952,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.3.5
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.3.5) · 2026-11-08
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.3.5) · 2026-11-08
 
 - 修复在线字幕番号匹配差异
 - 修复图片回退流程的内部校验错误
@@ -1948,7 +1974,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.3.2
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.3.2) · 2026-11-06
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.3.2) · 2026-11-06
 
 ### 已发布 26.3.3 版本镜像，请更新 Docker 镜像
 
@@ -1956,21 +1982,21 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.3.1
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.3.1) · 2026-11-06
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.3.1) · 2026-11-06
 
 - 联动 Emby 与 NGi 刮削
 - 合并分集的刮削记录
 
 ## 26.3.0
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.3.0) · 2026-11-06
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.3.0) · 2026-11-06
 
 - 修复监控目录刮削移动到默认目录的问题
 - 修复 Madouqu 的匹配逻辑
 
 ## 26.2.9
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.2.9) · 2026-11-05
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.2.9) · 2026-11-05
 
 变更已在上一版本列出。
 
@@ -1988,7 +2014,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.2.7
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.2.7) · 2026-11-04
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.2.7) · 2026-11-04
 
 - 优化调整刮削任务步骤顺序，翻译留到最后，避免失败浪费 Token
 - AVbase 现在能从当前商品页面识别 Getchu、Gyutto 等商店的主封面，不再受原来仅匹配 DMM 图片地址的限制
@@ -2008,7 +2034,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.2.6
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.2.6) · 2026-11-03
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.2.6) · 2026-11-03
 
 - 一些 UI 上的小优化
 
@@ -2016,7 +2042,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.2.5
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.2.5) · 2026-11-03 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.2.5) · 2026-11-03
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.2.5) · 2026-11-03 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.2.5) · 2026-11-03
 
 - 现可分开设置演员映射语言和标签映射语言
 
@@ -2024,7 +2050,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.2.3
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.2.3) · 2026-11-03 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.2.3) · 2026-11-03
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.2.3) · 2026-11-03 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/mdc-ngi/tags?name=26.2.3) · 2026-11-03
 
 - 修复 Fanart 网盘缩略图丢失（待确认）
 - 移除 NFO 变化检测，因为重新整理和刮削都会重新生成 NFO，没必要中断。
@@ -2037,7 +2063,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.2.2
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.2.2) · 2026-11-03
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.2.2) · 2026-11-03
 
 - 修复含91番号的误判
 - 添加外挂字幕跟随位置选项
@@ -2059,20 +2085,20 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.1.7
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.1.7) · 2026-11-02
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.1.7) · 2026-11-02
 
 - 添加 trawl scraper 模式支持
 
 ## 26.1.6
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.1.6) · 2026-11-02
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.1.6) · 2026-11-02
 
 - 迁移记录到数据库，不再使用 Json 保存历史记录，迁移完成并校验通过后删除原目录
 - 修复封面源下拉菜单遮挡
 
 ## 26.1.5
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.1.5) · 2026-11-01
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.1.5) · 2026-11-01
 
 - 修复图片尺寸 worker 失败
 - 添加视频分辨率探测超时选项
@@ -2080,7 +2106,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.1.3
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.1.3) · 2026-11-01
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.1.3) · 2026-11-01
 
 - 修复封面图片地址未解密导致通知失败
 - 优化手动任务/刮削记录的列表 UI 界面
@@ -2096,7 +2122,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.1.2
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.1.2) · 2026-11-01
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.1.2) · 2026-11-01
 
 - 修复刮削记录翻页加载缓慢的问题
 - 修复内置水印素材缺失
@@ -2106,7 +2132,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.1.1
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.1.1) · 2026-10-31
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.1.1) · 2026-10-31
 
 - 添加外挂字幕命名开关（设置-字幕）
 - 修复字幕命名与媒体不一致的问题
@@ -2117,20 +2143,20 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.1.0
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.1.0) · 2026-10-31
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.1.0) · 2026-10-31
 
 - 修复宽屏模式下刮削记录闪烁
 - 优化欧美海报裁剪配置
 
 ## 26.0.9
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.0.9) · 2026-10-30
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.0.9) · 2026-10-30
 
 - 再次修复欧美番号识别校验失败的问题
 
 ## 26.0.8
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.0.8) · 2026-10-30
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.0.8) · 2026-10-30
 
 - 优化海报模式的排列显示
 - 继续优化刮削资源占用
@@ -2151,7 +2177,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.0.6
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.0.6) · 2026-10-30
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.0.6) · 2026-10-30
 
 - 修复以演员命名目录时出现多人作品的问题
 - 修复FC2多 Part 刮削错误
@@ -2160,7 +2186,7 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.0.5
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.0.5) · 2026-10-29
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.0.5) · 2026-10-29
 
 - 修复男演员过滤与字段不能正确回退的问题
 - 修复 ThePornDB 路径限制的问题
@@ -2169,25 +2195,25 @@ Docker 镜像版本 26.11.21 以下需要更新镜像！
 
 ## 26.0.4
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.0.4) · 2026-10-29
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.0.4) · 2026-10-29
 
 - 优化欧美的刮削逻辑
 
 ## 26.0.3
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.0.3) · 2026-10-28
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.0.3) · 2026-10-28
 
 - 一些 UI 小瑕疵修复
 
 ## 26.0.2
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.0.2) · 2026-10-28
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.0.2) · 2026-10-28
 
 变更已在上一版本列出。
 
 ## 26.0.1
 
-[应用更新](https://github.com/li-peifeng/NGi/releases/tag/v26.0.1) · 2026-10-28
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v26.0.1) · 2026-10-28
 
 变更已在上一版本列出。
 
