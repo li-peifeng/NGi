@@ -4,6 +4,15 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2026.200
+
+[Docker 镜像](https://hub.docker.com/r/leolitaly/yori/tags?name=2026.200) · 2026-12-22
+
+### 👑 PRO 版本
+
+当前 HUB Docker 最新 Latest 版本 2026.200
+Docker 镜像版本 2026.200 以下需要更新镜像！
+
 ## 2026.199
 
 [应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.199) · 2026-12-22
