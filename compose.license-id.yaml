@@ -1,7 +1,7 @@
 # 硬件 UUID 不可用时叠加此配置。已有文件绑定的实例保留原挂载。
-# 使用包含设备标识自动生成支持的 NGi 应用版本。
+# 使用包含设备标识自动生成支持的 Yori 应用版本。
 services:
-  ngi:
+  yori:
     depends_on:
       license-id-init:
         condition: service_completed_successfully
@@ -9,7 +9,7 @@ services:
       - ngi-license-id:/run/ngi-license-id:ro
 
   license-id-init:
-    image: "${NG_LICENSE_IMAGE:-leolitaly/mdc-ngi:latest}"
+    image: "${NG_LICENSE_IMAGE:-leolitaly/yori:latest}"
     user: "0:0"
     entrypoint: ["python3", "-I", "-B", "-c"]
     command:
