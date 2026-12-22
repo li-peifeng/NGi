@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Yori YR emblem</title>
+<defs>
+<linearGradient id="purple" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e1c5ff"/><stop offset=".32" stop-color="#9672cb"/><stop offset=".57" stop-color="#bda0e8"/><stop offset="1" stop-color="#493477"/></linearGradient>
+<linearGradient id="front" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#70588f"/><stop offset=".4" stop-color="#d7bdf5"/><stop offset=".67" stop-color="#9878c9"/><stop offset="1" stop-color="#493479"/></linearGradient>
+<linearGradient id="fold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8d70c1"/><stop offset="1" stop-color="#30234e"/></linearGradient>
+<linearGradient id="gold" x1="0" y1=".2" x2="1" y2=".7"><stop stop-color="#ff8100"/><stop offset=".37" stop-color="#ffad13"/><stop offset=".56" stop-color="#fff1cc"/><stop offset=".73" stop-color="#ffb72c"/><stop offset="1" stop-color="#ff8700"/></linearGradient>
+<linearGradient id="orange" x1=".8" y1="0" x2=".2" y2="1"><stop stop-color="#a92b00"/><stop offset=".46" stop-color="#ff6200"/><stop offset=".78" stop-color="#ffad09"/><stop offset="1" stop-color="#ffe2a0"/></linearGradient>
+<linearGradient id="leg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b83200"/><stop offset=".45" stop-color="#ff6500"/><stop offset=".8" stop-color="#ffb11b"/><stop offset="1" stop-color="#ff8a00"/></linearGradient>
+<filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.5"/></filter></defs>
+<style>
+.trace { stroke-dasharray: 24 76; animation: sweep 3s linear infinite; }
+.purple-trace { animation-delay: -1.5s; }
+.halo { stroke-width: 8; opacity: .32; filter: url(#softGlow); }
+.core { stroke-width: 5.5; }
+.spark { stroke-width: 7; stroke-dasharray: 2 98; animation-name: sparkSweep; }
+@keyframes sweep { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -100; } }
+@keyframes sparkSweep { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -100; } }
+@media (prefers-reduced-motion: reduce) { .trace { animation: none; opacity: 0; } }
+</style>
+<g stroke-linejoin="round" stroke-linecap="round">
+<path d="M 510 680 Q 559 621 641 609 L 722 609 L 899 833 Q 903 839 893 839 H 753 Q 688 839 650 793 L 586 718 Q 553 680 510 680 Z" fill="url(#leg)" stroke="#e98a23" stroke-width="2"/>
+<path d="M 363 315 L 425 230 Q 455 186 515 186 H 743 C 873 186 965 269 965 385 C 965 513 858 615 723 615 H 649 Q 568 615 510 680 L 630 514 H 653 C 714 514 762 475 762 418 C 762 356 724 315 658 315 Z" fill="url(#orange)" stroke="#ffb541" stroke-width="2"/>
+<path d="M 363 315 L 425 230 Q 455 186 515 186 H 743 C 873 186 965 269 965 385 Q 965 443 937 488 C 943 390 842 315 690 315 Z" fill="url(#gold)" stroke="#ffcf70" stroke-width="2"/>
+<path d="M 363 315 H 690 C 842 315 943 390 937 488" fill="none" stroke="#fff0c8" stroke-width="2.5"/>
+<path d="M 55 270 H 229 Q 283 270 313 310 L 438 485 L 308 650 L 50 284 Q 42 270 55 270 Z" fill="url(#purple)" stroke="#a58bc7" stroke-width="2"/>
+<path d="M 382 452 L 438 485 L 308 650 L 271 598 Z" fill="url(#fold)"/>
+<path d="M 178 827 L 492 391 Q 523 348 575 348 H 707 Q 721 348 711 362 L 397 787 Q 359 839 292 839 H 182 Q 170 839 178 827 Z" fill="url(#front)" stroke="#a68bc9" stroke-width="2"/>
+<path d="M 183 827 L 496 393 Q 526 353 575 353 H 704" fill="none" stroke="#eadbff" stroke-opacity=".85" stroke-width="2"/>
+<path d="M 57 275 H 229 Q 280 275 309 313" fill="none" stroke="#eee0ff" stroke-opacity=".8" stroke-width="2"/>
+</g><g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5" pointer-events="none" aria-hidden="true">
+<path class="trace halo" pathLength="100" stroke="#ffd17a" d="M 363 315 L 425 230 Q 455 186 515 186 H 743 C 873 186 965 269 965 385 C 965 513 858 615 723 615 L 899 833 Q 903 839 893 839 H 753 Q 688 839 650 793 L 586 718 Q 553 680 510 680 L 630 514 H 653 C 714 514 762 475 762 418 C 762 356 724 315 658 315 Z"/>
+<path class="trace core" pathLength="100" stroke="#ffd17a" d="M 363 315 L 425 230 Q 455 186 515 186 H 743 C 873 186 965 269 965 385 C 965 513 858 615 723 615 L 899 833 Q 903 839 893 839 H 753 Q 688 839 650 793 L 586 718 Q 553 680 510 680 L 630 514 H 653 C 714 514 762 475 762 418 C 762 356 724 315 658 315 Z"/>
+<path class="trace spark" pathLength="100" stroke="#ffffff" d="M 363 315 L 425 230 Q 455 186 515 186 H 743 C 873 186 965 269 965 385 C 965 513 858 615 723 615 L 899 833 Q 903 839 893 839 H 753 Q 688 839 650 793 L 586 718 Q 553 680 510 680 L 630 514 H 653 C 714 514 762 475 762 418 C 762 356 724 315 658 315 Z"/>
+<path class="trace purple-trace halo" pathLength="100" stroke="#e5caff" d="M 55 270 H 229 Q 283 270 313 310 L 438 485 L 492 391 Q 523 348 575 348 H 707 Q 721 348 711 362 L 397 787 Q 359 839 292 839 H 182 Q 170 839 178 827 L 308 650 L 50 284 Q 42 270 55 270 Z"/>
+<path class="trace purple-trace core" pathLength="100" stroke="#e5caff" d="M 55 270 H 229 Q 283 270 313 310 L 438 485 L 492 391 Q 523 348 575 348 H 707 Q 721 348 711 362 L 397 787 Q 359 839 292 839 H 182 Q 170 839 178 827 L 308 650 L 50 284 Q 42 270 55 270 Z"/>
+<path class="trace purple-trace spark" pathLength="100" stroke="#ffffff" d="M 55 270 H 229 Q 283 270 313 310 L 438 485 L 492 391 Q 523 348 575 348 H 707 Q 721 348 711 362 L 397 787 Q 359 839 292 839 H 182 Q 170 839 178 827 L 308 650 L 50 284 Q 42 270 55 270 Z"/>
+</g>
+</svg>

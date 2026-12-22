@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/Yori.png" width="112" alt="Yori"></p>
+<p align="center"><img src="assets/Yori.svg" width="112" alt="Yori"></p>
 
 <h1 align="center">Yori</h1>
 
