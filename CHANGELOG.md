@@ -4,6 +4,14 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2026.198
+
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.198) · 2026-12-22
+
+### ✨ 新功能
+
+- 新的 SVG 动态图标。
+
 ## 2026.197
 
 [应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.197) · 2026-12-22
