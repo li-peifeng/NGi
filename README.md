@@ -11,11 +11,14 @@ Yori 是一款可自托管的影片刮削与媒体整理工具。它能识别影
 
 [最新 OTA](https://github.com/li-peifeng/Yori/releases/latest) · [中文 Wiki](https://github.com/li-peifeng/Yori/wiki) · [更新日志](CHANGELOG.md) · [版本适用范围](https://github.com/li-peifeng/Yori/wiki/版本适用范围) · [Telegram 交流群 @yorionly](https://t.me/yorionly) · [发布频道 @yori_releases](https://t.me/yori_releases)
 
-[插件仓库](https://github.com/li-peifeng/Yori-Plugins) · [字幕设置](https://github.com/li-peifeng/Yori/wiki/字幕匹配与命名) · [API 使用指南](https://github.com/li-peifeng/Yori/wiki/API接口)
+[Yori 源插件](https://github.com/li-peifeng/Yori-Plugins) · [Emby 的 Magic Tools 插件](https://github.com/li-peifeng/AVdb-Only/wiki/Emby插件) · [同步演员名到 Avdb](https://github.com/li-peifeng/Yori/wiki/自定义演员映射与AVDB#导出到-avdb) · [字幕设置](https://github.com/li-peifeng/Yori/wiki/字幕匹配与命名) · [API 使用指南](https://github.com/li-peifeng/Yori/wiki/API接口)
 
 ## 近期更新
 
-- **[2026.194 镜像](https://hub.docker.com/r/leolitaly/yori/tags?name=2026.194)** 启用 Yori 新标志和仓库地址。已有实例请[先升级基础镜像](https://github.com/li-peifeng/Yori/wiki/Docker部署#更新基础镜像)，保留原 Compose 项目、服务名、数据卷和许可证绑定。此版没有单独的 OTA 包。
+- **[2026.205](https://github.com/li-peifeng/Yori/releases/tag/v2026.205)**　影片和演员来源卡片显示网站图标。可在[数据源与优先级](https://github.com/li-peifeng/Yori/wiki/数据源与优先级)中按序号调整搜索顺序。
+- **[2026.204](https://github.com/li-peifeng/Yori/releases/tag/v2026.204)**　洗版时可[分别保留校对过的标题和简介](https://github.com/li-peifeng/Yori/wiki/洗版旧资源管理#保留校对过的标题和简介)，缺失的内容仍会补齐。
+- **[2026.201](https://github.com/li-peifeng/Yori/releases/tag/v2026.201)**　可[核对演员身份](https://github.com/li-peifeng/Yori/wiki/PRO演员管理与Emby自动补齐#核对演员身份)、[排除易混淆的别名](https://github.com/li-peifeng/Yori/wiki/自定义演员映射与AVDB#排除容易误认的别名)、逐片预览合并并撤销符合条件的出演关联转移。
+- **[升级到 Yori](https://github.com/li-peifeng/Yori/wiki/更新升级与回退#首次升级到-yori)**　原镜像仓库最后同步到 `2026.195`。请保留原 Compose 项目、服务名、数据卷和许可证绑定，改用 `leolitaly/yori`。
 - **[2026.193 应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.193)** 官方字幕完成首次同步后可离线检索，在字幕设置里可查看同步进度并手动检查更新。
 
 - **[26.12.04.1](https://github.com/li-peifeng/Yori/releases/tag/v26.12.04.1)** 厂商前缀番号统一按[短番号整理目录](https://github.com/li-peifeng/Yori/wiki/命名规则#番号与输出身份)。修复视频覆盖，[洗版](https://github.com/li-peifeng/Yori/wiki/洗版旧资源管理#选择要替换的附属文件)可把未勾选的图片、剧照、预告片和字幕随新版复用。
@@ -68,17 +71,19 @@ Yori 是一款可自托管的影片刮削与媒体整理工具。它能识别影
 | [高清海报与预告片](https://github.com/li-peifeng/Yori/wiki/图片下载裁剪与水印) | 可用 Tenhow 与日亚查找高清海报，支持人脸定位裁剪、自定义水印及本地 NFO 输出。预告片下载使用对应来源的代理，符合条件的大文件可续传。 |
 | [字幕自动补齐](https://github.com/li-peifeng/Yori/wiki/字幕匹配与命名) | 可匹配现有字幕，也可使用 Yori 字幕仓库和迅雷。开启仓库自动补齐后，可为缺字幕的已完成记录补字幕。 |
 | [已整理影片维护](https://github.com/li-peifeng/Yori/wiki/重新整理使用指南) | 可从记录重新套用命名规则，或批量原地更新 NFO。只执行「重新翻译」时，仅更新标题、简介译文和原位置的 NFO。 |
-| [洗版与 STRM](https://github.com/li-peifeng/Yori/wiki/洗版旧资源管理) | 可通过目录或 Emby 查找旧版，按画质、字幕等条件保留或替换。支持跨媒体库查找、CloudDrive2 路径映射和 STRM 原片联动。 |
-| [Emby 与 Magic Tools](https://github.com/li-peifeng/Yori/wiki/Emby与Magic-Tools联动刮削) | 从 Emby 菜单提交影片或整组分集。可开启刮削成功后的合并刷新，集中通知 Emby 更新元数据。 |
+| [洗版与 STRM](https://github.com/li-peifeng/Yori/wiki/洗版旧资源管理) | 可通过目录或 Emby 查找旧版，按画质、字幕等条件保留或替换。可分别保留旧版标题和简介。支持跨媒体库查找、CloudDrive2 路径映射和 STRM 原片联动。 |
+| [Emby 与 Magic Tools](https://github.com/li-peifeng/Yori/wiki/Emby与Magic-Tools联动刮削) | 在 Emby Web 菜单点「使用 Yori 刮削」，可提交单片、整组分集或跨目录多选。可开启刮削成功后的合并刷新，集中通知 Emby 更新元数据。 |
 | [演员与译名](https://github.com/li-peifeng/Yori/wiki/自定义演员映射与AVDB) | 用演员映射表统一别名或维护自定义显示名，可导出 JSON 或同步到兼容的 AVDB。标题与简介支持按配置翻译。 |
+| [Emby 演员管理](https://github.com/li-peifeng/Yori/wiki/PRO演员管理与Emby自动补齐) | 浏览选定 Emby 库的演员、作品和写真。可预览并补齐头像或简介、按筛选结果一键补齐无头像演员、核对并合并重名演员，或打开库内作品详情在线播放。 |
+| [新入库自动补齐](https://github.com/li-peifeng/Yori/wiki/PRO演员管理与Emby自动补齐#配置-emby-webhook) | 配置 Emby 的「新增媒体」Webhook 后，Yori 会为新入库影片的演员补充缺失资料，可查看回调和队列进度。 |
 
 ### PRO 功能
 
 | 功能 | 使用场景 |
 | --- | --- |
 | [媒体管理](https://github.com/li-peifeng/Yori/wiki/PRO媒体管理) | 索引本地及已挂载的影片，按目录或名称筛选。可直接编辑 NFO、海报和字幕，在影片所在目录刮削，或下载缺少的剧照、字幕和预告片。 |
-| [Emby 演员管理](https://github.com/li-peifeng/Yori/wiki/PRO演员管理与Emby自动补齐) | 浏览选定 Emby 库的演员、作品和写真。可预览并补齐头像或简介、按筛选结果一键补齐无头像演员、核对并合并重名演员，或打开库内作品详情在线播放。 |
-| [新入库自动补齐](https://github.com/li-peifeng/Yori/wiki/PRO演员管理与Emby自动补齐#配置-emby-webhook) | 配置 Emby 的「新增媒体」Webhook 后，Yori 会为新入库影片的演员补充缺失资料，可查看回调和队列进度。 |
+| [API Key 与权限](https://github.com/li-peifeng/Yori/wiki/API接口#密钥与地址) | 为每个应用创建密钥，按操作授权，可单独停用或重置。 |
+| [番号刮削 API](https://github.com/li-peifeng/Yori/wiki/番号刮削API) | 输入番号即可获取影片资料与图片，无需挂载影片或创建文件整理任务。 |
 
 ## 功能介绍
 
@@ -91,7 +96,7 @@ Yori 是一款可自托管的影片刮削与媒体整理工具。它能识别影
 | 移动 | 把视频移至整理目录，按命名和分类规则归档。 |
 | 软链接 | 在整理目录创建指向原视频的链接，播放器需要能访问原视频路径。 |
 | 重新整理 | 按当前视频路径查找成功记录，复用已保存的元数据重新命名和整理。 |
-| 原地整理 | 保留原视频路径和文件名，在原位置生成刮削资料。 |
+| 原地整理 | 在原目录生成刮削资料。Emby 联动时若启用了外挂字幕参与命名，文件名可能补上字幕后缀。 |
 
 **刮削流程**：识别番号和分集 → 从多个来源获取元数据 → 下载并处理图片 → 整理视频及字幕 → 生成 NFO 和其他已启用的附属文件。
 
@@ -125,7 +130,7 @@ Docker 镜像为 `leolitaly/yori`，支持 Linux AMD64 和 ARM64。可在 [Docke
 
 ### Docker Compose
 
-`leolitaly/yori:latest` 跟随最新镜像。需要固定版本时可用 `leolitaly/yori:2026.194`。从旧版升级时只需更新镜像，原镜像渠道也已同步。旧更新器可能无法检查新仓库，请勿把旧的 OTA 包上传到新版。
+`leolitaly/yori:latest` 跟随最新镜像。安装 [2026.205 应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.205) 前，使用低于 `2026.201` 的镜像需先[更新基础镜像](https://github.com/li-peifeng/Yori/wiki/Docker部署#更新基础镜像)。如需固定此次部署版本，可使用 `leolitaly/yori:2026.201`。
 
 新建 `compose.yaml`，把两个示例宿主目录换成实际路径。此示例使用 `0:0` 在容器内以 root 运行，可减少 NAS 宿主目录用户和组不匹配造成的权限问题。
 
