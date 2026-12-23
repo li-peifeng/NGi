@@ -4,6 +4,14 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2026.204
+
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.204) · 2026-12-23
+
+### ✨ 新功能
+
+- 洗版时可分别选择是否重新获取标题和简介。取消勾选就能保留校对过的内容，缺少的部分仍会自动补齐。
+
 ## 2026.203
 
 [应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.203) · 2026-12-23
