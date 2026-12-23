@@ -4,6 +4,14 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2026.205
+
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.205) · 2026-12-23
+
+### ✨ 新功能
+
+- 影片和演员数据源卡片现在显示网站图标，没有可用图标时显示首字母。
+
 ## 2026.204
 
 [应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.204) · 2026-12-23
