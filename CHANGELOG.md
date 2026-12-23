@@ -4,6 +4,24 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2026.207
+
+[Docker 镜像](https://hub.docker.com/r/leolitaly/yori/tags?name=2026.207) · 2026-12-23
+
+### ✨ 新功能
+
+- 主题和配色现在保存在数据库中，在一个浏览器里选好，其他浏览器也会同步。
+- 使用 SQLite 时，首次启动会尝试把旧任务库自动改名为 `yori.db`，保留任务和日志。
+
+### 🐛 修复
+
+- 修复部分存储设备不支持 SQLite 任务库安全改名时无法启动的问题，确定无法改名时可手动原地重命名成 yori.db
+
+### 👑 PRO 版本
+
+当前 HUB Docker 最新 Latest 版本 2026.207
+Docker 镜像版本 2026.207 以下需要更新镜像！
+
 ## 2026.206
 
 [应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.206) · 2026-12-23 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/yori/tags?name=2026.206) · 2026-12-23
