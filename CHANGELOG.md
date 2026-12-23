@@ -4,6 +4,21 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2026.202
+
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.202) · 2026-12-23
+
+### ✨ 新功能
+
+- 发布后自动生成本次更新的 Telegram 通知，打开 `TG.md` 即可复制发送。
+- 数据源优先级现在按顺序编号，数字越小越优先。展开后可用上下箭头调整顺序。
+
+### 🐛 修复
+
+- 修复重试刮削并完成洗版后，首页和刮削记录仍将任务列为「已回滚」的问题。之前的回滚记录仍可在详情中查看。
+- 修复刮削时把「▼すべて表示する」等展开、收起按钮误当成演员的问题。
+- 修复通过反向代理核对演员身份时，媒体库较大可能导致连接超时的问题。
+
 ## 2026.201
 
 [应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.201) · 2026-12-22 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/yori/tags?name=2026.201) · 2026-12-22
