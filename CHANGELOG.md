@@ -4,6 +4,21 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2026.206
+
+[Docker 镜像](https://hub.docker.com/r/leolitaly/yori/tags?name=2026.206) · 2026-12-23
+
+### ✨ 新功能
+
+- PRO 许可证升级到 Yori V2。原设备联网验证通过后自动迁移，无需重新激活，不扣换绑次数。
+- 备份文件、登录会话、洗版回收目录和 STRM 原片大小标记统一使用 Yori 名称，仍能识别旧备份和历史记录。
+- 使用 SQLite 时，首次启动会把旧任务库自动改名为 `yori.db`，保留任务和日志。
+
+### 👑 PRO 版本
+
+当前 HUB Docker 最新 Latest 版本 2026.206
+Docker 镜像版本 2026.206 以下需要更新镜像！
+
 ## 2026.205
 
 [应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.205) · 2026-12-23
