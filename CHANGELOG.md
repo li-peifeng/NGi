@@ -4,6 +4,14 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2026.203
+
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.203) · 2026-12-23
+
+### 🐛 修复
+
+- 修复首页上午 9 点多误显示「夜深了」的问题。
+
 ## 2026.202
 
 [应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.202) · 2026-12-23
