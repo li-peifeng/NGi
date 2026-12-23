@@ -4,6 +4,15 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2026.208
+
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.208) · 2026-12-24
+
+### 🐛 修复
+
+- 数据源卡片高度统一，Cookie 和 CD 标签与网址同一行显示，网址省略开头的 https://。
+- 修复刮削记录详情页的长标题过早换行、右侧留白过多的问题。
+
 ## 2026.207
 
 [应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.207) · 2026-12-23 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/yori/tags?name=2026.207) · 2026-12-23
