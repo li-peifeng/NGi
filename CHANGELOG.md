@@ -4,6 +4,14 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2026.210
+
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.210) · 2026-12-24
+
+### 🐛 修复
+
+- 修复自定义刮削已找到字幕，却误报同目录有其他视频使用该字幕名称的问题。确有重名时，日志会列出冲突文件。
+
 ## 2026.209
 
 [应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.209) · 2026-12-24
