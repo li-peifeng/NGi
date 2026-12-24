@@ -4,6 +4,21 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2026.209
+
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.209) · 2026-12-24
+
+### ✨ 新功能
+
+- 设置页点击上排分类后，当前页面和未保存的内容都会保留。点击下排标签才会切换页面。
+- 标签映射新增「NFO 仅写入映射表中的标签」开关。开启后，未匹配的标签和附加标签都不会写入 NFO。
+
+### 🐛 修复
+
+- 修复 Emby 演员补齐时可能把同一个 TMDB ID 写给不同人物的问题。遇到同片重复署名或身份冲突时会提示核对，避免误合并或混用资料。
+- 修复已匹配外挂字幕时，刮削成功通知仍显示「无字幕」的问题。
+- 修复使用 PostgreSQL 时，片名过长导致媒体管理无法保存扫描结果的问题。
+
 ## 2026.208
 
 [应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.208) · 2026-12-24
