@@ -4,6 +4,14 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2026.213
+
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.213) · 2026-12-25
+
+### ✨ 新功能
+
+- 设置新增「自动化」，可定时重试近期刮削失败、翻译失败或无字幕失败的任务，自定时间范围、间隔和最多次数。已刮削成功的影片只补译失败的标题或简介。
+
 ## 2026.212
 
 [应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.212) · 2026-12-25
