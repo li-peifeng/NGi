@@ -4,6 +4,14 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2026.215
+
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.215) · 2026-12-26
+
+### 🐛 修复
+
+- 修复手动选取四季主图或开启「随季节切换」后，主图颜色不跟随手动配色的问题。
+
 ## 2026.213
 
 [应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.213) · 2026-12-25
