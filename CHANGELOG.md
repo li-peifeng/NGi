@@ -4,6 +4,16 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2026.216
+
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.216) · 2026-12-26
+
+### ✨ 新功能
+
+- 「自动化」支持自由组合触发条件、筛选条件和执行动作。每条规则可单独启停、预览，设置运行时段、并发数、次数上限和 Telegram 通知。
+- 可自动补齐高清海报、封面、字幕和缺失的 NFO，探测画质，在数据源恢复后重试相关失败任务。媒体库日报和周报可通过 Telegram 推送新增影片、失败任务、缺失资料和空间变化。
+- 可按间隔或定时重试近期刮削失败、翻译失败或无字幕失败的任务，自定时间范围、间隔和最多次数。已刮削成功的影片只补译失败的标题或简介。
+
 ## 2026.215
 
 [应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.215) · 2026-12-26
