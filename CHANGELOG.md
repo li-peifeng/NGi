@@ -4,6 +4,15 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2026.217
+
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.217) · 2026-12-26
+
+### 🐛 修复
+
+- 修复频繁重启后许可证可能一直待确认、误退回标准版的问题。激活页会区分会话待确认和网络故障，重新输入原激活码可立即校验。
+- 修复部分网盘挂载在更新回收目录的 Emby 忽略规则时，洗版报错并回滚的问题。
+
 ## 2026.216
 
 [应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.216) · 2026-12-26
